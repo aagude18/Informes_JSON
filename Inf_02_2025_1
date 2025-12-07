@@ -1,0 +1,37 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "YESID TARRIBA - Luz Karime Ahumada",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CIENCIA AL PARQUE",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "Secretaría de Educación / UNIMINUTO",
+  "numero_participantes": {
+    "estudiantes": "100",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Dentro de la programación del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT) se desarrolló la actividad Ciencia al Parque, un espacio académico y cultural orientado a acercar la ciencia y la ingeniería a la comunidad. En un entorno abierto, estudiantes, docentes y visitantes interactuaron con demostraciones, charlas y experiencias prácticas relacionadas con diversas áreas del conocimiento. La jornada permitió divulgar los aportes de la investigación científica y la innovación tecnológica en la vida cotidiana.",
+  "objetivo_general": "Promover la apropiación social de la ciencia y la ingeniería mediante actividades de divulgación que fortalezcan la formación integral de los estudiantes y acerquen el conocimiento a la comunidad.",
+  "objetivos_especificos": [
+    "Mostrar aplicaciones de la ciencia y la ingeniería en contextos reales.",
+    "Incentivar el interés de los estudiantes por la investigación y la innovación.",
+    "Generar un espacio de interacción entre la universidad y la comunidad.",
+    "Divulgar de manera práctica y sencilla proyectos desarrollados en el marco del ECINT."
+  ],
+  "resultados_aprendizaje_estudiantes": "Identificar la importancia de la divulgación científica como herramienta educativa. Reconocer la utilidad de la ciencia y la ingeniería en la solución de problemas cotidianos. Valorar el intercambio de conocimientos entre estudiantes, docentes y la sociedad. Desarrollar una visión crítica sobre el papel de la universidad en la apropiación social del conocimiento.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación mediante observación de la participación de los asistentes en estaciones y dinámicas, complementada con una retroalimentación final para recopilar percepciones relevantes sobre lo aprendido.",
+  "rubricas_evaluacion": "Criterios basados en el interés mostrado por los participantes, nivel de comprensión, capacidad de relacionar conocimientos con la vida cotidiana y disposición a interactuar en las dinámicas. La evidencia se recopiló mediante observación activa y comentarios de los asistentes.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y evidencia de participación virtual si aplica.",
+  "archivo_fuente": "Formato Informe CIENCIA AL PARQUE V5 .docx",
+  "fecha_procesamiento": "2025-12-05"
+}

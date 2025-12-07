@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo Cardenas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "WTEC-STEM",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del día de la mujer se presentó la conferencia WTEC-STEM a cargo de la conferencista Martha Sofía Carrillo Landeazábal, destacada profesional con amplia trayectoria en ingeniería industrial, administración y docencia universitaria. El contenido abordó las brechas de género en las carreras STEM, sus causas, retos y oportunidades, así como estrategias para impulsar el liderazgo femenino en tecnología e ingeniería. El evento se llevó a cabo en la sala de Audiovisuales y contó con la participación activa de docentes y estudiantes.",
+  "objetivo_general": "Reflexionar sobre los desafíos y oportunidades que enfrentan las mujeres en las carreras STEM, con el fin de promover una mayor conciencia sobre la equidad de género y fomentar la participación activa en iniciativas que impulsen el liderazgo femenino en tecnología e ingeniería.",
+  "objetivos_especificos": [
+    "Identificar las principales causas de la brecha de género en las carreras STEM y su impacto en el desarrollo profesional de las mujeres.",
+    "Analizar las oportunidades y retos que existen en el ámbito educativo y laboral para fomentar la equidad de género en tecnología e ingeniería.",
+    "Proponer estrategias y acciones concretas que los estudiantes puedan implementar para promover el liderazgo femenino y la inclusión en el campo STEM."
+  ],
+  "resultados_aprendizaje_estudiantes": "Comprensión de la ética profesional y su impacto en la ingeniería. Conocimiento de retos actuales en la ingeniería relacionados con transformación digital, innovación tecnológica y globalización. Capacidad para integrar la sostenibilidad en proyectos de ingeniería considerando impactos ambientales y sociales. Desarrollo de habilidades de análisis crítico e intercambio de ideas. Aplicación de un enfoque integral que articule aspectos éticos, técnicos y de sostenibilidad.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluaciones participativas mediante foros de discusión y debates grupales, centrados en el análisis de casos prácticos relacionados con ética, retos actuales de la ingeniería y sostenibilidad. Incluye autoevaluación y reflexión personal para identificar la integración de los conceptos revisados en la práctica profesional.",
+  "rubricas_evaluacion": "Evaluación por pares entre docentes y estudiantes. Evaluación sumativa basada en rúbrica con criterios cualitativos y cuantitativos: comprensión de conceptos, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y evidencia de participación virtual si aplica.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5.docx",
+  "fecha_procesamiento": "2025-12-05"
+}
