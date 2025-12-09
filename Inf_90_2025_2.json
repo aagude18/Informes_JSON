@@ -1,0 +1,48 @@
+{
+  "mes": "",
+  "año": "2025",
+  "responsable_actividad": "JULIO CESAR MARTINEZ",
+  "programa": "INGENIERIA DE SISTEM,AS",
+  "facultad": "FACI",
+  "nombre_actividad": "MARATON DE PROGRAMACION Cartagena Smart & Accesible",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Educación Continuada",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "8",
+    "docentes": "2",
+    "externos": "4",
+    "administrativos": "2",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La Maratón de Programación 'Cartagena Smart & Accesible' es un evento de alta intensidad diseñado para retar la creatividad, el pensamiento lógico y las habilidades de programación de los estudiantes. La competencia se desarrolla en tres fases eliminatorias que simulan el ciclo completo del desarrollo de software, desde la ideación y estructuración algorítmica hasta la implementación y validación del código en condiciones de presión.",
+  "objetivo_general": "Evaluar la destreza técnica, la eficiencia algorítmica y la capacidad de resolución de problemas lógicos complejos mediante un sistema de retos progresivos que culmina en una prueba de alto nivel.",
+  "objetivos_especificos": [
+    "Diseñar una campaña para asegurar alta participación estudiantil.",
+    "Enfatizar que la maratón evalúa destreza técnica y capacidad de resolución lógica.",
+    "Crear un set de retos que simule el ciclo completo de desarrollo de software.",
+    "Elaborar criterios de evaluación basados en funcionalidad, eficiencia y creatividad.",
+    "Asegurar equipos, conectividad y software necesario para los participantes.",
+    "Configurar sistema de recepción y calificación automatizada de soluciones.",
+    "Ejecutar estrictamente las tres fases eliminatorias de la maratón.",
+    "Disponer de soporte técnico para infraestructura y herramientas.",
+    "Recopilar datos sobre eficiencia algorítmica y calidad del código final.",
+    "Difundir resultados y destacar las soluciones más creativas."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Aplicar estructuras de datos y algoritmos complejos en la resolución de problemas bajo presión.",
+    "Diseñar e implementar soluciones de software funcionales con principios de diseño limpio y accesible.",
+    "Proponer soluciones sociales creativas alineadas con la temática Cartagena Smart & Accessible.",
+    "Resolver problemas de manera autónoma evitando dependencia de IA para la lógica central del código."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología progresiva por fases eliminatorias donde un jurado evalúa desempeño, diseño, funcionalidad y eficiencia del código en cada etapa.",
+  "rubricas_evaluacion": "Criterios: Diseño limpio y accesible (20), Validaciones (20), Manejo de errores (10), Funcionalidad completa (30), Valor agregado (10), Código limpio y optimizado (10). Criterios de desempate basados en tiempo y orden de entrega.",
+  "evidencias": "",
+  "archivo_fuente": "7590.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

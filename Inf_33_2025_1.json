@@ -1,0 +1,42 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "TULIO MUENTES",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT: Visita Empresarial PROELECTRICA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "PROELECTRICA",
+  "numero_participantes": {
+    "estudiantes": "13",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La visita empresarial a la compañía PROELECTRICA se desarrolló en el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT). Los estudiantes de ingeniería conocieron de primera mano los procesos de generación y distribución de energía, así como los procedimientos de control, seguridad y mantenimiento que garantizan la operación eficiente de la planta. La actividad permitió una articulación directa entre la formación académica y la práctica industrial.",
+  "objetivo_general": "Analizar los procesos de generación y gestión de energía en PROELECTRICA, fortaleciendo la formación profesional mediante la observación directa de un entorno industrial real.",
+  "objetivos_especificos": [
+    "Reconocer la infraestructura y los equipos utilizados en la generación y distribución de energía.",
+    "Identificar los protocolos de seguridad y mantenimiento aplicados en la operación de la planta.",
+    "Relacionar los conocimientos adquiridos en el aula con los procesos observados en campo.",
+    "Incentivar la reflexión sobre la eficiencia energética y la sostenibilidad en el sector eléctrico."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Comprenden la operación general de una empresa de generación de energía.",
+    "Relacionan los conceptos teóricos de ingeniería eléctrica con los procesos industriales observados.",
+    "Valoran la importancia de la seguridad, la eficiencia y la sostenibilidad en el sector energético.",
+    "Fortalecen su visión profesional mediante la experiencia directa en un entorno industrial."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Encuesta de retroalimentación aplicada al finalizar la visita, con valoración de 1 a 5 sobre comprensión de procesos, relación con conocimientos académicos y aporte de la actividad a la formación profesional.",
+  "rubricas_evaluacion": "Comprensión de los procesos de generación; relación teoría–práctica; participación activa durante la visita; reflexión sobre sostenibilidad. Evaluado mediante respuestas sistematizadas de la encuesta aplicada.",
+  "evidencias": "Listados de asistencia, fotografías, registros de la visita y copia de la encuesta aplicada.",
+  "archivo_fuente": "OK Formato Informe ECINT Visita Empresarial PROELECTRICA V5 .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

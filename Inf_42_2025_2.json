@@ -1,0 +1,36 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS",
+  "programa": "ELECTRÓNICA",
+  "facultad": "FACI",
+  "nombre_actividad": "Robótica para UNITECNARITOS",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "1",
+    "docentes": "3",
+    "externos": "10",
+    "administrativos": "1",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco de las estrategias de integración y fortalecimiento del bienestar institucional, la FACI y Bienestar Institucional desarrollaron una actividad dirigida a los hijos de los colaboradores. La jornada consistió en una clase especial de robótica donde los niños y jóvenes interactuaron con kits tecnológicos, experimentaron con el armado de prototipos y comprendieron principios básicos de programación y automatización.",
+  "objetivo_general": "Acercar a las nuevas generaciones al mundo de la ciencia y la tecnología, fomentando la creatividad, el pensamiento lógico y el trabajo en equipo en un ambiente lúdico y educativo.",
+  "objetivos_especificos": [
+    "Fomentar en los hijos de los colaboradores el interés por la ciencia y la tecnología mediante experiencias prácticas en robótica.",
+    "Promover la creatividad y el aprendizaje lúdico en un espacio institucional.",
+    "Fortalecer los vínculos entre la institución y las familias mediante actividades formativas."
+  ],
+  "resultados_aprendizaje_estudiantes": "Se fortaleció el vínculo entre la institución, los colaboradores y sus familias, reafirmando el compromiso institucional con la formación integral y el bienestar comunitario.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se realizó mediante observación directa de la participación, retroalimentación espontánea y análisis de indicadores de logro como entusiasmo, trabajo colaborativo, comprensión básica de conceptos y satisfacción general. También se registró evidencia visual mediante fotografías y videos.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "OK FT-CRNI-003 Formato Informe de actividades de funcionarios Robótica para UNITECNARITOS.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

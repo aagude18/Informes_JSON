@@ -1,0 +1,36 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO - FUNDAMENTOS DE SEPARABILIDAD Y HOMOGENEIDAD",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Universidad Continental (Perú)",
+  "numero_participantes": {
+    "estudiantes": "4",
+    "docentes": "2",
+    "externos": "16",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Clase Espejo desarrollada entre UNITECNAR y la Universidad Continental (Perú), titulada 'Fundamentos de Separabilidad y Homogeneidad'. Realizada el 27 de marzo mediante Zoom, enfocada en conceptos fundamentales del análisis matemático aplicados a espacios métricos y topológicos. Incluyó ejercicios prácticos, discusión académica y trabajo colaborativo.",
+  "objetivo_general": "Desarrollar la capacidad de entender y aplicar sucesiones y series infinitas en la resolución de problemas matemáticos y su aplicación en otras disciplinas.",
+  "objetivos_especificos": [
+    "Explicar los conceptos teóricos de separabilidad y homogeneidad dentro del análisis matemático y su relación con los espacios métricos y topológicos.",
+    "Aplicar los principios de separabilidad y homogeneidad en ejercicios prácticos para la resolución de problemas matemáticos.",
+    "Fomentar la participación activa y el análisis crítico mediante discusión académica y trabajo colaborativo."
+  ],
+  "resultados_aprendizaje_estudiantes": "Desarrollan la capacidad de entender y aplicar sucesiones y series infinitas en la resolución de problemas matemáticos y su aplicación en otras disciplinas.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Resolución de problemas, análisis teórico-práctico y participación activa en clase. Se evaluó comprensión conceptual y capacidad de aplicar principios matemáticos en ejercicios.",
+  "rubricas_evaluacion": "Se evaluó precisión en cálculos, claridad de procedimientos, justificación de resultados, participación activa, formulación de preguntas y relación de conceptos teóricos con aplicaciones prácticas.",
+  "evidencias": "Ejercicios resueltos, esquemas conceptuales y encuestas aplicadas a los estudiantes.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (4).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

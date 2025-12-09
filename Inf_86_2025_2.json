@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "TORNEO DE ROBOTICA UNINUÑEZ",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "UNINUÑEZ",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en analizar la participación y observación del Torneo de Robótica realizado por la Corporación Universitaria Rafael Núñez – UNINUÑEZ, en el cual estudiantes de diferentes instituciones demostraron habilidades en programación, electrónica, diseño e innovación robótica. Los participantes deben evaluar el desarrollo del evento, las dinámicas de competencia, los retos robóticos y el desempeño de los equipos, incluyendo —si estuvo presente— la participación del semillero SIRATEC de UNITECNAR.",
+  "objetivo_general": "Analizar la experiencia académica y competitiva del Torneo de Robótica de UNINUÑEZ, reconociendo las competencias tecnológicas y estratégicas desarrolladas por los equipos participantes.",
+  "objetivos_especificos": [
+    "Observar e identificar las estrategias de diseño, programación y resolución de retos aplicadas por los equipos participantes, evaluando cómo estas contribuyen al desempeño, innovación y aprendizaje durante la competencia."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante describe y analiza la dinámica del Torneo de Robótica de UNINUÑEZ, interpretando las competencias técnicas, colaborativas y creativas demostradas por los equipos y reconociendo el aporte educativo de este tipo de espacios en la formación tecnológica.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante acompañamiento del proceso de observación; evaluación reflexiva sobre la capacidad del estudiante para interpretar críticamente la experiencia; y revisión de evidencias académicas como informe, presentación, registro o análisis final.",
+  "rubricas_evaluacion": "La rúbrica evalúa la claridad en la descripción del torneo, precisión de observaciones técnicas, coherencia del análisis de estrategias aplicadas, profundidad de la reflexión sobre competencias desarrolladas, uso adecuado de la información recopilada y calidad del informe o presentación final.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - TORNEO DE ROBOTICA – TECNOLOGICO DE COMFENALCO.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

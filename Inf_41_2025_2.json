@@ -1,0 +1,37 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO",
+  "programa": "TODOS",
+  "facultad": "FACI",
+  "nombre_actividad": "INGE SKILLS: No más caos: ordena tu vida profesional con Notion y Jira",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Virtual",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco de la estrategia de fortalecimiento de competencias digitales, se desarrolló de manera virtual el evento INGE SKILLS: 'No más caos: ordena tu vida profesional con Notion y Jira', dirigido a estudiantes y profesionales interesados en la gestión eficiente del tiempo, tareas y proyectos. Durante la jornada, los participantes exploraron el uso de herramientas digitales como Notion y Jira, ampliamente utilizadas en entornos académicos, empresariales e industriales para la planificación, organización y seguimiento de actividades. La modalidad virtual facilitó el acceso a contenidos prácticos y dinámicos, contribuyendo al desarrollo de habilidades en productividad y trabajo colaborativo.",
+  "objetivo_general": "Fortalecer las competencias en gestión del tiempo y organización profesional mediante el aprendizaje y uso práctico de las herramientas digitales Notion y Jira.",
+  "objetivos_especificos": [
+    "Introducir a los participantes en el uso de Notion como plataforma para la gestión personal y académica.",
+    "Explorar las funcionalidades de Jira para la planificación y seguimiento de proyectos.",
+    "Fomentar la integración de metodologías ágiles en la organización de tareas mediante estas plataformas.",
+    "Promover la productividad y el trabajo colaborativo virtual mediante buenas prácticas en gestión digital."
+  ],
+  "resultados_aprendizaje_estudiantes": "",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe NO MAS CAOS.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

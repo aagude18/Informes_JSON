@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Programación Inteligente: Potenciando el futuro de la ingeniera en sistemas con inteligencia Artificial",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Luis Reyes - UNIVERSIDAD DR. JOSE GREGORIO HERNANDEZ, VENEZUELA",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en analizar cómo la inteligencia artificial está transformando la programación tradicional y potenciando el futuro de la ingeniería en sistemas. Los estudiantes exploraron herramientas de IA aplicadas al desarrollo de software, automatización, optimización de código, análisis predictivo y creación de sistemas inteligentes. Debieron seleccionar un caso, herramienta o aplicación de IA, estudiarlo y elaborar una reflexión sobre su impacto en la productividad, innovación y los perfiles profesionales del ingeniero en sistemas.",
+  "objetivo_general": "Comprender el papel de la inteligencia artificial en la evolución de la programación y su impacto en el futuro de la ingeniería en sistemas, mediante el análisis de herramientas, aplicaciones y tendencias emergentes.",
+  "objetivos_especificos": [
+    "Identificar y describir una herramienta, técnica o aplicación de IA que actualmente se utilice para mejorar procesos de programación, evaluando su utilidad, ventajas y transformaciones que genera en el trabajo del ingeniero en sistemas."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante analiza una aplicación o herramienta de inteligencia artificial relacionada con la programación, explicando su funcionamiento, sus aportes a la optimización y automatización del desarrollo de software, y reflexionando sobre su impacto en los perfiles profesionales y en el futuro de la ingeniería en sistemas.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante seguimiento y retroalimentación al análisis del caso seleccionado; evaluación reflexiva valorando la comprensión crítica del papel de la IA en la programación; y evidencias académicas mediante informe, análisis o presentación final.",
+  "rubricas_evaluacion": "La rúbrica evaluará precisión en la descripción de la herramienta de IA, claridad del análisis de funcionamiento, pertinencia de ventajas y limitaciones expuestas, profundidad de la reflexión sobre su impacto en la programación y en la ingeniería en sistemas, así como coherencia y calidad del informe o presentación final.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - Programación Inteligente Potenciando el futuro de la ingeniera en sistemas con inteligencia Artificial.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

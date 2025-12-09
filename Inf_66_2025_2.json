@@ -1,0 +1,37 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS PEREZ",
+  "programa": "ÁREA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "TRANSFORMANDO RETOS EN SOLUCIONES",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Educación Continuada",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "KEVIN CUETO, DEYSON PEÑA",
+  "numero_participantes": {
+    "estudiantes": "24",
+    "docentes": "1",
+    "externos": "2",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La conferencia alusiva al Día del Ingeniero, titulada 'Transformando retos en soluciones: el ingeniero innovador', fue un espacio académico organizado por la Corporación Universitaria Tecnicaribe – UNITECNAR. El evento tuvo como propósito resaltar el papel del ingeniero en la sociedad moderna, destacando cómo la creatividad y la innovación permiten convertir los desafíos en oportunidades de desarrollo sostenible.",
+  "objetivo_general": "Analizar el papel del ingeniero innovador en la transformación de los retos actuales en soluciones efectivas, sostenibles y orientadas al progreso social y tecnológico.",
+  "objetivos_especificos": [
+    "Promover la reflexión sobre la importancia de la innovación y la creatividad en el ejercicio profesional de la ingeniería.",
+    "Identificar estrategias que permitan a los ingenieros generar soluciones que aporten al desarrollo sostenible.",
+    "Motivar a los estudiantes y profesionales de la ingeniería a desarrollar una mentalidad proactiva frente a los desafíos del entorno laboral y social.",
+    "Fomentar la aplicación de metodologías innovadoras que impulsen el crecimiento económico y tecnológico del país."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante comprende la relevancia de la innovación y la creatividad en la ingeniería y logra aplicarlas como herramientas fundamentales para resolver problemas reales de manera eficiente y sostenible. Desarrolla una visión más amplia del impacto del ingeniero como agente de cambio dentro de la sociedad y las organizaciones.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Participación activa durante la conferencia, reflexión crítica posterior al evento y elaboración de un informe escrito donde el estudiante demuestre la comprensión de los temas tratados. Se fomenta el análisis personal sobre el rol del ingeniero innovador y la aplicación de los conceptos en contextos reales.",
+  "rubricas_evaluacion": "Comprensión del tema (30%): claridad en los conceptos de innovación, creatividad y sostenibilidad. Análisis crítico (25%): profundidad en la reflexión sobre el ingeniero como agente transformador. Aplicación práctica (20%): capacidad para proponer ejemplos aplicables al contexto profesional. Redacción y presentación (15%): coherencia, claridad y corrección del texto. Participación (10%): disposición para interactuar y aportar durante la actividad.",
+  "evidencias": "",
+  "archivo_fuente": "FORMATO INFORME.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

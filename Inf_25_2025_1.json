@@ -1,0 +1,36 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "Héctor de la Torre",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "MONTAJE Y PROGRAMACIÓN DE VEHÍCULO CON TARJETA ARDUINO (CONTROL IR Y SIGUELÍNEA)",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento 'Legado UNITECNAR: Montaje y Programación de Vehículo con Tarjeta Arduino' se realizó el 24 de abril de 2025. Su propósito fue acercar a los participantes a la programación y control de sistemas electrónicos aplicados a la robótica básica. Durante el taller se abordaron dos modalidades: el control de un vehículo mediante señal infrarroja (IR) usando un control remoto, y la programación de un vehículo autónomo seguidor de línea con sensores de infrarrojos. La actividad, dirigida por el egresado Héctor de la Torre, promovió el aprendizaje práctico, la creatividad y la integración entre electrónica y programación aplicada a la ingeniería.",
+  "objetivo_general": "Fortalecer las competencias básicas en montaje y programación de sistemas electrónicos mediante el uso de la tarjeta Arduino, aplicados al control de vehículos en diferentes modalidades.",
+  "objetivos_especificos": [
+    "Introducir a los participantes en los fundamentos del uso de la tarjeta Arduino.",
+    "Desarrollar el montaje de un vehículo controlado por señal infrarroja mediante un control remoto.",
+    "Programar y poner en funcionamiento un vehículo seguidor de línea utilizando sensores de infrarrojos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Reconocen componentes básicos de un sistema de control con Arduino; aplican principios de programación en el funcionamiento de vehículos robóticos; evidencian la relación entre hardware y software; muestran interés por continuar explorando la robótica aplicada.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación mediante observación directa del desempeño en montaje, programación y operación de los vehículos; participación activa y respuestas a preguntas orientadoras sobre el funcionamiento de cada modalidad.",
+  "rubricas_evaluacion": "Rúbrica simplificada basada en comprensión de conceptos, identificación de aplicaciones prácticas y participación activa. Se valora mediante preguntas orientadoras, ejemplos mencionados por los asistentes y disposición a intervenir.",
+  "evidencias": "Fotos, listado de asistencia y otros registros de participación.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios Montaje y Programación De Vehículo Con Tarjeta Arduino para dos Modalidades Control de vehículo a través de IR Infrarrojo Con Control Remoto y Vehícul.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

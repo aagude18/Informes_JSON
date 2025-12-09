@@ -1,0 +1,39 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS",
+  "programa": "INGENIERÍA ELECTRÓNICA",
+  "facultad": "INGENIERÍA",
+  "nombre_actividad": "VISITA EMPRESARIAL CON ESTUDIANTES DE PASANTÍA DE MÉXICO – TELEDATA COLOMBIA",
+  "tipo_actividad": "Ruta Académica",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "TELEDATA COLOMBIA",
+  "numero_participantes": {
+    "estudiantes": "2",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "La visita fue realizada por estudiantes internacionales de la Universidad Tecnológica de Xicotepec de Juárez (UTXJ), quienes se encuentran en pasantía en UNITECNAR. La actividad consistió en un recorrido académico por la empresa Teledata Colombia S.A.S., compañía líder en telecomunicaciones, automatización, ciberseguridad y seguridad electrónica. Los estudiantes conocieron procesos reales de infraestructura de redes, videovigilancia, telefonía IP, conectividad avanzada e importación y distribución tecnológica. La visita fue acompañada por el director de programas, Alexander Agudelo, y el docente del área de Sistemas, Alexander Castellón, generando integración entre teoría y práctica y fortaleciendo competencias profesionales e interculturales.",
+  "objetivo_general": "Fortalecer la formación profesional de los estudiantes pasantes mediante la observación y análisis de los procesos operativos, tecnológicos y comerciales de Teledata Colombia S.A.S., en el contexto real del sector de telecomunicaciones y comercio internacional.",
+  "objetivos_especificos": [
+    "Fortalecer el aprendizaje práctico mediante la observación y análisis de procesos reales en telecomunicaciones, ciberseguridad y comercio internacional.",
+    "Vincular la teoría académica con el entorno empresarial colombiano, comprendiendo la aplicación real de soluciones tecnológicas y procesos de importación y distribución.",
+    "Fomentar competencias profesionales e interculturales que integren saberes técnicos y comerciales con experiencias vivenciales."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "El estudiante identifica y analiza procesos tecnológicos y logísticos aplicados en una empresa líder del sector tecnológico colombiano.",
+    "El estudiante integra conocimientos teóricos con experiencias prácticas en un entorno empresarial internacional."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Cada estudiante expone en máximo 10 minutos los aprendizajes clave y su aplicación en su campo profesional. El docente utiliza una lista de verificación con criterios como participación, interés, vinculación de conocimientos previos y capacidad de análisis.",
+  "rubricas_evaluacion": "Rúbrica de presentación oral (10 minutos) con criterios: claridad, dominio del tema, aplicación profesional y comunicación. Cada criterio se evalúa con 5 pts (Excelente), 3 pts (Aceptable) o 1 pt (Insuficiente) según desempeño.",
+  "evidencias": "Fotos, listados de asistencia y demás registros fotográficos.",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios V5 (1) (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

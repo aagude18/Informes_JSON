@@ -1,0 +1,43 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "TPC, TS, IS",
+  "facultad": "FACI",
+  "nombre_actividad": "Charla: Pro y Contras de la Inteligencia Artificial en la Educación Básica y Media en Cartagena",
+  "tipo_actividad": "",
+  "modalidad_actividad": "",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Cursos, Educación Continuada, Servicios de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "40",
+    "docentes": "",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "Se llevó a cabo una charla titulada 'Pro y contras de la inteligencia artificial en la educación básica y media en Cartagena' dirigida a estudiantes de grados 10° y 11° de la I.E. El Líbano. La sesión abordó conceptos fundamentales de inteligencia artificial, sus aplicaciones en el ámbito educativo, sus beneficios y los riesgos asociados al uso de esta tecnología en procesos escolares. Los estudiantes participaron activamente mediante espacios de diálogo y reflexión, promoviendo un análisis crítico, ético y responsable frente a los impactos de la IA en la enseñanza y el aprendizaje.",
+  "objetivo_general": "Analizar los beneficios y desafíos que representa la implementación de la inteligencia artificial (IA) en la educación básica y media, promoviendo una reflexión crítica y responsable entre los estudiantes de grado 10° y 11° de la Institución Educativa El Líbano.",
+  "objetivos_especificos": [
+    "Identificar las principales aplicaciones de la inteligencia artificial en el ámbito educativo y su impacto en el aprendizaje.",
+    "Reconocer las ventajas que ofrece la IA en el desarrollo de nuevas metodologías de enseñanza y personalización del aprendizaje.",
+    "Reflexionar sobre los riesgos, limitaciones y posibles efectos negativos del uso inadecuado de la inteligencia artificial en contextos escolares.",
+    "Fomentar el pensamiento crítico y ético frente al uso de herramientas tecnológicas emergentes en la educación.",
+    "Motivar a los estudiantes a explorar el papel de la IA como una herramienta complementaria y no sustitutiva del docente."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Analizaron críticamente los beneficios y riesgos del uso de la IA en procesos educativos.",
+    "Comprendieron las principales aplicaciones de la IA en el aula y su impacto en el aprendizaje.",
+    "Reflexionaron sobre la importancia de un uso ético y responsable de tecnologías emergentes.",
+    "Participaron activamente en espacios de discusión reflexiva sobre la IA y su papel en la educación."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "INFORME - LA IA EN LOS JOEVENES - IE DEL LIBANO.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,41 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "IS, TS",
+  "facultad": "FACI",
+  "nombre_actividad": "Laboratorio: Enrutamiento Estático",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "CORPORACIÓN UNIVERSITARIA ANTONIO JOSÉ DE SUCRE – UAJS",
+  "numero_participantes": {
+    "estudiantes": "43",
+    "docentes": "1",
+    "externos": "1",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Se llevó a cabo una movilidad nacional entrante con la participación de 43 estudiantes de Ingeniería de Sistemas de la Corporación Universitaria Antonio José de Sucre (UAJS). La Facultad de Ciencias de la Ingeniería de UNITECNAR recibió a los participantes y desarrolló un taller práctico de laboratorio centrado en enrutamiento IP. Durante la actividad se configuraron routers, analizaron tablas de enrutamiento y se aplicaron conceptos fundamentales de direccionamiento y rutas estáticas. La jornada fortaleció el intercambio académico, la cooperación interinstitucional y la aplicación práctica de conocimientos en redes de datos.",
+  "objetivo_general": "Fortalecer las competencias prácticas de los estudiantes participantes en la movilidad nacional entrante de la Corporación Universitaria Antonio José de Sucre (UAJS) mediante el desarrollo de una práctica de laboratorio en enrutamiento IP que permita aplicar los fundamentos de direccionamiento y configuración de redes, promoviendo el intercambio académico y la integración interinstitucional.",
+  "objetivos_especificos": [
+    "Aplicar los conceptos fundamentales del direccionamiento y enrutamiento IP en la configuración de dispositivos de red.",
+    "Desarrollar habilidades prácticas en la implementación y verificación de rutas estáticas en entornos reales.",
+    "Fomentar el intercambio de conocimientos y experiencias entre los estudiantes de la UAJS y UNITECNAR, fortaleciendo la cooperación académica entre ambas instituciones."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Comprende los principios básicos del enrutamiento IP y su importancia en la comunicación entre redes.",
+    "Configura correctamente dispositivos de red aplicando protocolos de enrutamiento estático.",
+    "Analiza y soluciona problemas de conectividad derivados de configuraciones inadecuadas de enrutamiento.",
+    "Demuestra habilidades de trabajo colaborativo y aprendizaje compartido durante la movilidad académica."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología mixta que combina cuestionarios pre y post actividad, evaluación de proyectos, talleres prácticos, demostraciones y observación directa del desempeño durante las actividades. Se evalúa la participación activa, el desempeño técnico, la colaboración y el análisis crítico del proceso.",
+  "rubricas_evaluacion": "Incluye evaluación por pares (docentes y estudiantes) y evaluación sumativa con criterios como comprensión de conceptos, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Evidencias fotográficas (no adjuntas en el documento).",
+  "archivo_fuente": "Informe-Movilidad_Nacional_Entrante-UAJS.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "ZAMIR BLANCO",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT: Vibe Coding con AI",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "UNIVERSIDAD INTERNACIONAL DE LA FLORIDA",
+  "numero_participantes": {
+    "estudiantes": "79",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT) se desarrolló el taller 'Vibe Coding con AI', realizado el 14 de mayo, con la participación de 79 asistentes entre estudiantes y egresados. La actividad contó con la intervención virtual de un conferencista invitado de la Universidad Internacional de la Florida, quien compartió experiencias y conocimientos sobre el uso de la inteligencia artificial en procesos de programación creativa. El espacio permitió a los participantes acercarse a nuevas tendencias en algoritmos y herramientas inteligentes aplicadas al desarrollo de software.",
+  "objetivo_general": "Fomentar el aprendizaje práctico sobre la aplicación de la inteligencia artificial en el ámbito del desarrollo de software creativo mediante un taller interactivo.",
+  "objetivos_especificos": [
+    "Presentar conceptos básicos y avanzados de programación apoyada en inteligencia artificial.",
+    "Promover la participación activa de estudiantes y egresados en dinámicas de codificación con AI.",
+    "Motivar a la comunidad académica a explorar nuevas herramientas digitales para la innovación.",
+    "Establecer un vínculo de cooperación académica con la Universidad Internacional de la Florida."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los asistentes comprendieron la relevancia de la inteligencia artificial en entornos de programación actuales, identificaron herramientas que facilitan la creación de aplicaciones con soporte en AI y reconocieron el valor de la innovación tecnológica para el desarrollo de nuevas soluciones.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación mediante observación de la participación en las dinámicas del taller, interacción con el conferencista y retroalimentación recopilada sobre la aplicabilidad de las herramientas aprendidas.",
+  "rubricas_evaluacion": "Disposición para interactuar, comprensión de conceptos presentados, relación entre AI y programación, y nivel de interés demostrado en las dinámicas. Evidenciada mediante participación y comentarios durante el taller.",
+  "evidencias": "Fotos, listados de asistencia y códigos QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe ECINT Vibe Coding con AI.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

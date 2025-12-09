@@ -1,0 +1,51 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "TET-TEI-TI, TS, IS",
+  "facultad": "FACI",
+  "nombre_actividad": "INGE SKILLS: Energía Solar: Clave para la Transformación Energética Sostenible",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Virtual",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "32",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento INGE SKILLS se llevó a cabo en modalidad virtual como un espacio académico de reflexión y formación sobre el papel de la energía solar en la transición hacia un modelo energético sostenible. La jornada permitió la participación de estudiantes, docentes y profesionales interesados en comprender los alcances de las energías renovables y su impacto en el desarrollo sostenible. La virtualidad facilitó la interacción con expertos, el acceso a contenidos actualizados y la democratización del conocimiento, fortaleciendo la formación en temas de innovación, eficiencia energética y sostenibilidad.",
+  "objetivo_general": "Analizar de manera virtual el potencial de la energía solar como estrategia clave en la transformación energética sostenible, fomentando la apropiación de conocimientos y habilidades técnicas en los participantes.",
+  "objetivos_especificos": [
+    "Presentar los fundamentos técnicos de la energía solar y sus principales aplicaciones en distintos sectores productivos.",
+    "Reconocer el papel de la energía fotovoltaica en la mitigación del cambio climático y la reducción de la dependencia de combustibles fósiles.",
+    "Fortalecer competencias técnicas en el diseño e implementación de sistemas solares mediante un espacio virtual de aprendizaje colaborativo.",
+    "Promover la innovación y el emprendimiento digital en proyectos relacionados con la energía solar y la sostenibilidad."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Reconocer las últimas innovaciones y tendencias en ingeniería y tecnología en Sun Energy.",
+    "Describir los conceptos y técnicas presentadas durante las conferencias y talleres.",
+    "Utilizar las habilidades técnicas adquiridas en talleres y actividades prácticas en proyectos académicos.",
+    "Distinguir diferentes enfoques y soluciones a desafíos actuales en ingeniería y tecnología.",
+    "Diseñar proyectos innovadores utilizando los conocimientos y experiencias obtenidas.",
+    "Juzgar la eficacia de las soluciones propuestas durante el evento."
+  ],
+  "resultados_aprendizaje_docentes": [
+    "Identificar innovaciones y tendencias en Energía Solar.",
+    "Explicar conceptos y técnicas avanzadas presentadas en el encuentro.",
+    "Implementar nuevas estrategias y herramientas tecnológicas en sus prácticas docentes.",
+    "Comparar metodologías educativas y tecnológicas para mejorar la enseñanza en ingeniería y tecnología.",
+    "Desarrollar nuevos planes de estudio y proyectos educativos basados en lo aprendido.",
+    "Valorar la eficacia de innovaciones educativas y tecnológicas aplicadas en su práctica docente."
+  ],
+  "metodologia_evaluacion_ra": "Metodología mixta con instrumentos cualitativos y cuantitativos: cuestionarios pre y post evento, evaluación de proyectos, talleres prácticos, demostraciones, y observación directa de la participación en conferencias, talleres y discusiones en grupo.",
+  "rubricas_evaluacion": "Evaluación por pares (docentes y estudiantes). Evaluación sumativa que combina criterios cualitativos y cuantitativos: comprensión de conceptos, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Banner de la actividad y evidencias fotográficas (no adjuntas en el archivo).",
+  "archivo_fuente": "Informe - Energia Solar.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

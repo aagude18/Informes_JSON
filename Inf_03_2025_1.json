@@ -1,0 +1,38 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "TODOS FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "RUTA CULTURAL Y CIENTIFICA",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Educación Continuada, Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "ALCALDIA DE CARTAGENA, UNIMINUTO, RIESCAR",
+  "numero_participantes": {
+    "estudiantes": "24",
+    "docentes": "5",
+    "externos": "3",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Participación del Primer Encuentro STEM en la ciudad de Cartagena, organizado por UNIMINUTO y la Secretaría de Educación. El evento Cartagena FEST-STEM+, realizado del 22 al 27 de febrero de 2025, contó con la participación de UNITECNAR como ponente, evaluador, expositor y formador. Se impactó a 23 niños, adolescentes y jóvenes en las instalaciones de la institución, promoviendo la innovación, la ciencia y el reconocimiento del capital científico y cultural de Cartagena.",
+  "objetivo_general": "Participar en el Primer Encuentro Cartagena FEST-STEM+ para promover el intercambio de conocimientos científicos y culturales, inspirar a los jóvenes a proyectar un futuro vinculado a la innovación y el conocimiento, y fortalecer la visibilidad institucional de UNITECNAR.",
+  "objetivos_especificos": [
+    "Contribuir como ponentes, evaluadores, expositores y formadores en el evento, destacando la participación activa de UNITECNAR.",
+    "Facilitar la visita de 80 niños, adolescentes y jóvenes, proporcionándoles un entorno educativo y motivador.",
+    "Promover el capital científico y cultural de Cartagena, incentivando en los participantes el pensamiento crítico, la creatividad y el trabajo colaborativo.",
+    "Utilizar las instalaciones de UNITECNAR para actividades educativas, asegurando un espacio adecuado para los estudiantes.",
+    "Fortalecer la relación con UNIMINUTO, la Secretaría de Educación y otras instituciones participantes para futuras colaboraciones."
+  ],
+  "resultados_aprendizaje_estudiantes": "Participación en el evento como oportunidad para promover el intercambio de conocimientos científicos y culturales, inspirar innovación y fortalecer la visibilidad institucional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa del desempeño y participación de los estudiantes en actividades y retos; recolección de retroalimentación cualitativa de participantes, docentes y organizadores.",
+  "rubricas_evaluacion": "Evaluación de resultados de retos mediante creatividad, pensamiento crítico, resolución de problemas y trabajo en equipo; revisión de actividades en salas de sistemas para verificar cumplimiento de objetivos; informe final consolidando observaciones, retroalimentación, encuestas y resultados.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (1).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

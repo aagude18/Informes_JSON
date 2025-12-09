@@ -1,0 +1,38 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "LUZ KARIME AHUMADA TORRES, ZAMYR BLANCO, IVAN NARVAEZ, ALEXANDR CASTELLON",
+  "programa": "ÁREA DE SISTEMAS Y AFINES",
+  "facultad": "FACI",
+  "nombre_actividad": "KODO TAKAI",
+  "tipo_actividad": "Congreso",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "USB / CECAR / UCV / UAJS / UNITECNAR",
+  "numero_participantes": {
+    "estudiantes": "100",
+    "docentes": "",
+    "externos": "6",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La competencia internacional Kodo Takai 2025 es un evento académico y cultural que reúne a participantes de distintos países para promover la disciplina, el trabajo en equipo y la excelencia a través de retos técnicos y formativos, fortaleciendo el intercambio internacional y el espíritu del Kodo Takai.",
+  "objetivo_general": "Fomentar el intercambio académico, cultural y tecnológico entre participantes de diferentes países, promoviendo valores como la disciplina, el respeto, la perseverancia y la excelencia mediante la realización de competencias y actividades formativas en el marco del Kodo Takai 2025.",
+  "objetivos_especificos": [
+    "Fortalecer las competencias técnicas y formativas de los participantes a través de retos y dinámicas colaborativas.",
+    "Promover el trabajo en equipo, la disciplina y el respeto como valores fundamentales del espíritu Kodo Takai.",
+    "Favorecer el intercambio cultural y académico entre instituciones nacionales e internacionales.",
+    "Posicionar a UNITECNAR como escenario de proyección internacional en eventos de innovación, cultura y tecnología.",
+    "Motivar a los estudiantes a participar en espacios de competencia sana que impulsen su desarrollo personal y profesional."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes aplican sus conocimientos en programación, lógica y resolución de problemas para desarrollar soluciones innovadoras a los retos propuestos, demostrando habilidades técnicas, pensamiento crítico y trabajo colaborativo, en coherencia con los valores de disciplina, respeto y excelencia que promueve el Kodo Takai 2025.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se realizó mediante una competencia práctica de programación con criterios establecidos: precisión y funcionalidad del código, capacidad de resolución de problemas, eficiencia en el uso del tiempo y recursos, trabajo en equipo, y creatividad en la solución. Se combinaron observación directa, evaluación del producto final y retroalimentación de los jurados.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "FORMATO INFORME FINAL  KODO TAKAI.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

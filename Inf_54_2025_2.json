@@ -1,0 +1,37 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS PEREZ",
+  "programa": "INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "LA INGENIERÍA QUE CONECTA LA INNOVACIÓN Y LA INDUSTRIA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Virtual",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "10",
+    "docentes": "",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "3"
+  },
+  "descripcion_actividad": "La actividad consistió en una conferencia virtual titulada 'La Ingeniería que conecta la Innovación y la Industria', organizada por Unitecnar en el marco del ciclo Inge Skills Conferencias. El evento fue impartido por la Ingeniera Industrial y Magíster en Gestión de la Innovación, Yossely Arias Pérez, quien compartió conceptos clave sobre innovación, su relación con la industria y el papel de la ingeniería como motor de transformación tecnológica y social.",
+  "objetivo_general": "Analizar el papel de la ingeniería como puente entre la innovación y la industria, destacando su importancia en el desarrollo de soluciones tecnológicas y productivas que impulsen la competitividad y el cambio organizacional.",
+  "objetivos_especificos": [
+    "Explicar el concepto de innovación y su impacto en la transformación de insumos en productos y servicios a gran escala.",
+    "Identificar cómo la ingeniería contribuye a la implementación de enfoques innovadores en procesos industriales.",
+    "Reconocer la relación entre tecnología, innovación e industria como factores clave en el fortalecimiento de organizaciones y proyectos académicos.",
+    "Fomentar en los participantes la reflexión sobre la importancia de la innovación como motor de cambio en la sociedad actual."
+  ],
+  "resultados_aprendizaje_estudiantes": "Al finalizar la conferencia, los participantes comprendieron la importancia de la innovación aplicada a la ingeniería y la industria, identificaron herramientas conceptuales y prácticas para integrar procesos innovadores en su quehacer profesional, y reconocieron el rol estratégico de la ingeniería en el desarrollo de soluciones tecnológicas que promueven el crecimiento y fortalecimiento de las organizaciones.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se implementó mediante la observación de la participación activa de los asistentes, el registro de asistencia y la aplicación de una encuesta de retroalimentación, con el fin de evidenciar la comprensión del papel de la innovación y su aplicación en la ingeniería y los procesos industriales.",
+  "rubricas_evaluacion": "Criterios evaluados: comprensión del concepto de innovación, aplicación práctica en la industria, participación e interacción en la conferencia y reflexión crítica sobre la importancia de la ingeniería como motor de cambio. Los niveles de desempeño oscilan entre excelente y insuficiente.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios V5(3) (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

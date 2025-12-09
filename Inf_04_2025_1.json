@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO - UNISIMON - UNITECNAR - ÉTICA PROFESIONAL",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Híbrido",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "UNISIMON",
+  "numero_participantes": {
+    "estudiantes": "29",
+    "docentes": "2",
+    "externos": "14",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Clase Espejo titulada 'Ética y Profesión', realizada el 11 de marzo de 2025 en el aula B211. La sesión exploró el rol del profesional desde una perspectiva ética, promoviendo el pensamiento crítico, la responsabilidad y la reflexión sobre principios éticos aplicados al ejercicio laboral. Se fomentó el análisis de situaciones reales, el intercambio de ideas y la participación activa entre estudiantes y docentes.",
+  "objetivo_general": "Fomentar la reflexión y el análisis crítico sobre el rol del profesional desde una perspectiva ética, a través de la aplicación de conceptos adquiridos, con el fin de fortalecer la responsabilidad y el compromiso en el ejercicio de su profesión.",
+  "objetivos_especificos": [
+    "Analizar los principios éticos fundamentales que rigen el ejercicio profesional en distintas disciplinas.",
+    "Promover la participación activa y el intercambio de ideas entre estudiantes y docentes.",
+    "Aplicar los conceptos aprendidos en la evaluación de situaciones éticas reales dentro del ámbito laboral."
+  ],
+  "resultados_aprendizaje_estudiantes": "Ejemplifica su rol como profesional partiendo de los conceptos aprendidos.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología combinada con observación directa, análisis de reflexiones escritas y retroalimentación cualitativa mediante encuestas. Se valoró la argumentación, comprensión de principios éticos y aplicación en contextos profesionales.",
+  "rubricas_evaluacion": "Evaluación de discusiones y análisis de casos; valoración de reflexiones escritas; revisión de herramientas de síntesis como mapas mentales o resúmenes; retroalimentación cualitativa mediante encuestas.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5.docx",
+  "fecha_procesamiento": "2025-12-05"
+}

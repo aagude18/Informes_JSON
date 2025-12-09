@@ -1,0 +1,36 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS",
+  "programa": "COMUNITARIO",
+  "facultad": "FACI",
+  "nombre_actividad": "ENCUENTRO DE PADRES DE FAMILIA – CURSO DE EXCEL",
+  "tipo_actividad": "Capacitación",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "7",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 20 de septiembre se realizó en UNITECNAR el II Encuentro de Padres de Familia – Plan Enlace, un espacio para fortalecer los vínculos entre las familias y la institución. Durante la jornada se llevó a cabo una capacitación gratuita en herramientas tecnológicas (Excel) dirigida a los padres de los estudiantes. La actividad, desarrollada en la sala de sistemas, fue orientada por docentes especializados, quienes guiaron a los participantes en el aprendizaje práctico de funciones básicas de Excel como herramienta de organización y manejo de información.",
+  "objetivo_general": "Fortalecer los lazos familiares y universitarios mediante la capacitación en el uso de herramientas tecnológicas que permitan a los padres de familia adquirir competencias básicas para apoyar el proceso académico y personal de sus hijos.",
+  "objetivos_especificos": [
+    "Brindar formación práctica a los padres en el uso de Excel como herramienta de apoyo en la organización y manejo de información.",
+    "Fomentar la participación activa de los padres en actividades académicas y de integración universitaria.",
+    "Desarrollar un espacio de acercamiento entre la institución y las familias para fortalecer la comunicación y el trabajo conjunto."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los padres de familia adquirieron conocimientos básicos en el manejo de Excel y Word, fortaleciendo su autonomía tecnológica y su capacidad para apoyar los procesos académicos de sus hijos. Además, se consolidó un espacio de integración que fomenta el vínculo entre la universidad y las familias.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se realizó mediante ejercicios prácticos en Excel desarrollados en el aula de sistemas, acompañados de observación directa por parte de los instructores y preguntas de retroalimentación para verificar la comprensión y apropiación de los contenidos.",
+  "rubricas_evaluacion": "Aplicación práctica: 3 pts (excelente) realiza ejercicios sin ayuda; 2 pts (aceptable) requiere poca ayuda; 1 pt (insuficiente) requiere apoyo total. Comprensión: 3 pts entiende y explica funciones; 2 pts comprende parcialmente; 1 pt no comprende funciones. Participación: 3 pts participa activamente; 2 pts participación intermitente; 1 pt no participa.",
+  "evidencias": "",
+  "archivo_fuente": "ENCUENTRO DE EPADRES DE FAMILIA - CURSO DE EXCEL.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

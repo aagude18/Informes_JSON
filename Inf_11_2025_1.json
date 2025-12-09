@@ -1,0 +1,36 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo Cardenas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "VIVE TRANQUILO VIVE FELIZ CON ELIXIR",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "5"
+  },
+  "descripcion_actividad": "Conferencia sobre el lenguaje de programación funcional Elixir. El conferencista Andrés Ruiz Castellón, desarrollador senior con experiencia en Amazon, Spotify y Reddit, presentó las bondades del lenguaje, su concurrencia, escalabilidad y casos reales de uso. La actividad buscó acercar a los asistentes al mundo de Elixir, promoviendo su aprendizaje y mostrando oportunidades profesionales.",
+  "objetivo_general": "Incentivar a los asistentes a iniciar su carrera como desarrolladores utilizando Elixir, destacando ventajas y desafíos propios del lenguaje.",
+  "objetivos_especificos": [
+    "Explicar conceptos fundamentales de Elixir, incluyendo sintaxis, concurrencia y escalabilidad.",
+    "Demostrar mediante ejemplos prácticos cómo Elixir se usa en aplicaciones reales.",
+    "Identificar desafíos comunes al trabajar con Elixir y proponer buenas prácticas para superarlos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Comprensión de principios éticos, retos actuales de la ingeniería, sostenibilidad, análisis crítico e integración de enfoques interdisciplinarios en la práctica profesional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Foros de discusión, debates grupales y autoevaluación personal; evaluación basada en análisis crítico, argumentación, aplicación de conceptos y reflexión profesional.",
+  "rubricas_evaluacion": "Evaluación por pares (docentes y estudiantes); rúbrica sumativa con criterios de comprensión conceptual, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Se deben agregar fotos, lista de asistencia y/o códigos QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (3).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

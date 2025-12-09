@@ -1,0 +1,37 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "CONTEXTO DE LA FORMACIÓN DOCENTE EN IA COMO TECNOLOGIA EMERGENTE EN COLOMBIA Y LATINOAMERICA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "CLAUDIA TORRES - UNITECNAR",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en analizar el contexto actual de la formación docente en Inteligencia Artificial como tecnología emergente en Colombia y Latinoamérica, identificando los retos, avances y oportunidades que enfrentan las instituciones educativas al integrar la IA en los procesos pedagógicos. Se estudian documentos oficiales, tendencias regionales, políticas públicas y casos de implementación, reflexionando sobre las competencias necesarias para que los docentes incorporen la IA en la enseñanza de manera ética, crítica y efectiva.",
+  "objetivo_general": "Comprender el contexto de la formación docente en Inteligencia Artificial en Colombia y Latinoamérica, analizando sus oportunidades, desafíos y proyecciones educativas para promover el desarrollo de competencias digitales y pedagógicas pertinentes al siglo XXI.",
+  "objetivos_especificos": [
+    "Identificar las principales políticas, lineamientos y estrategias para la formación docente en IA en Colombia y Latinoamérica.",
+    "Analizar los desafíos y brechas existentes en la capacitación docente respecto al uso pedagógico de la IA.",
+    "Reflexionar sobre las implicaciones éticas, pedagógicas y sociales del uso de tecnologías emergentes en la educación.",
+    "Evaluar experiencias, casos o modelos exitosos de formación docente en IA en el ámbito regional."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante analiza críticamente el contexto de la formación docente en IA en Colombia y Latinoamérica, identificando políticas, retos y oportunidades, y propone reflexiones fundamentadas sobre las competencias docentes necesarias para integrar tecnologías emergentes de manera ética y pedagógicamente pertinente.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se desarrolla mediante observación directa, análisis de participación en debates y talleres, elaboración de estudios de caso o propuestas de integración de IA en el aula, autoevaluación, coevaluación y valoración de producto final basado en coherencia, pertinencia y argumentación ética y socioeducativa.",
+  "rubricas_evaluacion": "La rúbrica evalúa claridad al describir el contexto de formación docente en IA, pertinencia del análisis de políticas y tendencias, profundidad de la reflexión crítica, identificación adecuada de retos y oportunidades, solidez argumentativa, calidad de fuentes consultadas, coherencia del informe y uso adecuado de lenguaje académico.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios -  CONTEXTO DE LA FORMACIÓN DOCENTE EN IA COMO TECNOLOGIA EMERGENTE EN COLOMBIA Y LATINOAMERICA.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

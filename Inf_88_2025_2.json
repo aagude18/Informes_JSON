@@ -1,0 +1,35 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "YESID TARRIBA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "ENCUENTRO DE SEMILLEROS UNAD",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Otros",
+  "tipo_movilidad": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "UNAD – UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA",
+  "numero_participantes": {
+    "estudiantes": "6",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Encuentro de Semilleros UNAD es un espacio académico diseñado para la socialización de proyectos de investigación, innovación y desarrollo tecnológico liderados por estudiantes. UNITECNAR participó con sus estudiantes semilleristas, quienes presentaron avances investigativos y compartieron experiencias con otros grupos académicos de la región, fortaleciendo la cultura investigativa institucional.",
+  "objetivo_general": "Promover la investigación formativa mediante la participación de estudiantes semilleristas en espacios académicos regionales que fomenten la divulgación científica y el intercambio de conocimientos.",
+  "objetivos_especificos": [
+    "Fortalecer competencias investigativas a través de la presentación de proyectos en escenarios académicos, desarrollando habilidades de comunicación científica, argumentación y rigor metodológico."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante comunica con claridad y sustento académico los avances de su proyecto de investigación, integrando fundamentos metodológicos, análisis de datos y conclusiones pertinentes. Aplica métodos y técnicas de programación para resolver problemas computacionales complejos, demostrando eficiencia algorítmica, dominio del lenguaje y capacidad para trabajar bajo condiciones propias de una competencia técnica.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante acompañamiento previo a la sustentación; evaluación reflexiva posterior al evento; análisis de soluciones propuestas; y evidencias académicas como presentación, póster, resumen extendido, acta de participación, códigos fuente y bitácoras.",
+  "rubricas_evaluacion": "La rúbrica evalúa claridad expositiva, dominio conceptual, calidad metodológica, uso de soportes visuales, coherencia de conclusiones, argumentación frente a preguntas, pertinencia de evidencias entregadas y reflexión posterior del proceso investigativo.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - ENCUENTRO DE SEMILLEROS UNAD.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

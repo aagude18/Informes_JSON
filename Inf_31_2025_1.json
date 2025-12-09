@@ -1,0 +1,37 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "ZAMIR BLANCO",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT: Conferencia – Datos gobernados, decisiones acertadas: El camino hacia una empresa Data Driven",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "GREENAPPS",
+  "numero_participantes": {
+    "estudiantes": "79",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT), se llevó a cabo la conferencia 'Datos gobernados, decisiones acertadas: El camino hacia una empresa Data Driven'. El evento contó con participación de 79 asistentes entre estudiantes y egresados. El conferencista, representante de la empresa Greenapps, participó de manera virtual, compartiendo conocimientos sobre gestión y gobierno de datos, destacando su importancia para la toma de decisiones estratégicas en organizaciones modernas.",
+  "objetivo_general": "Promover la comprensión de la importancia del gobierno de datos y su impacto en la toma de decisiones estratégicas en empresas orientadas hacia un modelo Data Driven.",
+  "objetivos_especificos": [
+    "Exponer los fundamentos de la gestión y el gobierno de datos en el entorno empresarial.",
+    "Destacar cómo la calidad de los datos influye en la efectividad de las decisiones estratégicas.",
+    "Motivar a los asistentes a reconocer el valor de los datos como activos clave en ingeniería y gestión.",
+    "Fortalecer el vínculo académico entre UNITECNAR y la empresa Greenapps."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los asistentes comprendieron la relevancia del gobierno de datos como herramienta fundamental para la transformación digital y la competitividad empresarial. Identificaron las ventajas de adoptar un enfoque Data Driven y reconocieron la aplicabilidad de estas prácticas en su desempeño profesional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación mediante observación de la participación activa, preguntas y comentarios durante la conferencia, permitiendo valorar el nivel de comprensión y apropiación de los conceptos presentados.",
+  "rubricas_evaluacion": "Atención al contenido presentado; capacidad para relacionar los conceptos con situaciones reales; participación en preguntas o aportes; interés demostrado en la temática.",
+  "evidencias": "Participación registrada, listados de asistencia, fotografías del evento y capturas de interacción virtual.",
+  "archivo_fuente": "Formato Informe ECINT Conferencia Datos gobernados, desiciones acertadas El camino hacia una empresa Data Driven .docx",
+  "fecha_procesamiento": "2025-12-06"
+}

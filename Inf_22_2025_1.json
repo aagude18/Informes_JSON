@@ -1,0 +1,37 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO – MODELADO MATEMÁTICO A TRAVÉS DE LAS EDO",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "INTERCONTINENTAL PERÚ",
+  "numero_participantes": {
+    "estudiantes": "40",
+    "docentes": "2",
+    "externos": "16",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Se llevó a cabo la Clase Espejo 'Modelado Matemático a través de las Ecuaciones Diferenciales Ordinarias (EDO)', enfocada en el uso de las EDO para representar, analizar y resolver problemas en ingeniería y ciencias aplicadas. La actividad permitió a los estudiantes identificar modelos en situaciones reales y formular ecuaciones diferenciales que describieran dinámicas físicas, biológicas y de sistemas de ingeniería, incluyendo discusiones de casos prácticos y aplicación de métodos analíticos y numéricos.",
+  "objetivo_general": "Desarrollar competencias en el modelado matemático de fenómenos físicos y de ingeniería mediante la formulación y resolución de ecuaciones diferenciales ordinarias.",
+  "objetivos_especificos": [
+    "Analizar problemas reales susceptibles de ser modelados mediante ecuaciones diferenciales ordinarias.",
+    "Formular modelos matemáticos que representen dinámicas de sistemas físicos, biológicos o de ingeniería.",
+    "Aplicar técnicas analíticas y numéricas para resolver ecuaciones diferenciales ordinarias e interpretar los resultados obtenidos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes desarrollan competencias en el modelado matemático mediante la formulación y resolución de ecuaciones diferenciales ordinarias aplicadas a fenómenos reales.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Se implementó aprendizaje activo mediante formulación de modelos matemáticos, resolución de EDO con métodos exactos y aproximados, elaboración de informes técnicos y discusión de resultados. Incluyó talleres colaborativos y la resolución de un caso completo de modelado.",
+  "rubricas_evaluacion": "Participación activa en ejercicios y debates; calidad del trabajo colaborativo; correcta formulación de modelos matemáticos; resolución adecuada de EDO mediante métodos analíticos y numéricos; interpretación de resultados; claridad en la argumentación matemática.",
+  "evidencias": "Ejercicios resueltos, informes técnicos, talleres colaborativos y registros fotográficos.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (7) (1).docx",
+  "fecha_procesamiento": "2025-12-06"
+}
+

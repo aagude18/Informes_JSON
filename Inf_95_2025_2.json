@@ -1,0 +1,38 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "CAMILO JOSE MOLINA",
+  "programa": "INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "WORKSHOP DE ARTICULACIÓN ACADÉMICA: “CULTURA DE LA PRODUCTIVIDAD PARA EL FUTURO”",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Saliente",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "I.E MADRE GABRIELA DE SAN MARTIN",
+  "numero_participantes": {
+    "estudiantes": "90",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Workshop de Articulación Académica “Cultura de la Productividad para el Futuro” fue una jornada formativa realizada el 25 de noviembre de 2025, dirigida a estudiantes del Colegio Madre Gabriela de San Martín y otras instituciones educativas. Incluyó charlas motivacionales, talleres prácticos, dinámicas de productividad, recorridos guiados por laboratorios y asesorías vocacionales. Su propósito fue acercar a los estudiantes a conceptos de productividad, gestión del tiempo y trabajo colaborativo, además de presentar la oferta académica de la Facultad y fortalecer la articulación educativa con instituciones externas.",
+  "objetivo_general": "Fomentar la cultura de la productividad en estudiantes de educación media mediante actividades académicas y prácticas que integren conocimientos, herramientas y experiencias formativas orientadas al desarrollo personal y profesional.",
+  "objetivos_especificos": [
+    "Sensibilizar a los estudiantes sobre la importancia de la productividad en su formación académica y futura vida laboral.",
+    "Fortalecer la articulación académica entre la Facultad y el Colegio Madre Gabriela de San Martín, así como con otras instituciones de la ciudad.",
+    "Presentar los programas académicos de la Facultad que promueven la gestión, innovación y mejora continua.",
+    "Desarrollar actividades prácticas que permitan a los jóvenes aplicar técnicas básicas de gestión del tiempo y trabajo en equipo.",
+    "Orientar vocacionalmente a los estudiantes hacia perfiles profesionales relacionados con la eficiencia y la productividad."
+  ],
+  "resultados_aprendizaje_estudiantes": "Al finalizar el workshop, los estudiantes serán capaces de reconocer y aplicar conceptos básicos de productividad personal, identificar técnicas para mejorar la gestión del tiempo y el trabajo colaborativo, y comprender las oportunidades académicas asociadas a carreras orientadas a la eficiencia, la logística, la administración y la innovación.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación participativa durante talleres y dinámicas; desafíos de productividad aplicados a situaciones reales; encuesta de satisfacción para identificar comprensión y apropiación; socialización final en la que los estudiantes compartieron reflexiones y aprendizajes.",
+  "rubricas_evaluacion": "La rúbrica contempla cinco criterios: comprensión del concepto de productividad, gestión del tiempo, trabajo en equipo, desarrollo de propuestas y actitud frente a la actividad. Cada criterio se evalúa en cuatro niveles: Excelente, Bueno, Aceptable e Insuficiente, permitiendo valorar aplicación práctica, participación, creatividad, organización y motivación demostrada durante el workshop.",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe WORKSHOP DE ARTICULACIÓN ACADÉMICAV5 .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

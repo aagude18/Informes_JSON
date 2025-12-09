@@ -1,0 +1,42 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "KIMBERLY BARRIOS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER EXCEL – IE NUESTRA SEÑORA DEL PERPETUO SOCORRO",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 13 de junio se realizó en la Institución Educativa Nuestra Señora del Perpetuo Socorro, en articulación con UNITECNAR, un Taller de Excel orientado a fortalecer las competencias digitales de los participantes. La facilitadora Kimberly Barrios guió la jornada, enfocada en funciones básicas del programa y su aplicación en actividades académicas y laborales. La actividad promovió el aprendizaje práctico y apoyó la proyección social institucional.",
+  "objetivo_general": "Fortalecer las competencias en el manejo de Microsoft Excel mediante un taller práctico orientado a la aplicación de funciones básicas para la organización y análisis eficiente de información.",
+  "objetivos_especificos": [
+    "Reconocer la interfaz y las funciones elementales de Microsoft Excel.",
+    "Aplicar herramientas básicas para organizar y analizar datos.",
+    "Desarrollar ejercicios prácticos que promuevan autonomía en el uso del programa."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Identifican las principales herramientas y funciones de Excel.",
+    "Elaboran tablas y aplican fórmulas básicas para la gestión de datos.",
+    "Desarrollan autonomía en el uso de Excel para actividades académicas y cotidianas."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa de la facilitadora y revisión de los ejercicios prácticos desarrollados por los participantes.",
+  "rubricas_evaluacion": "Rúbrica simplificada basada en comprensión de conceptos, identificación de aplicaciones prácticas y participación activa, evidenciada mediante respuestas orientadoras y ejemplos mencionados por los asistentes.",
+  "evidencias": "Fotos, listado de asistencia y demás registros del taller.",
+  "archivo_fuente": "Formato Informe de Taller Excel - IE NUESTRA SEÑORA DEL PERPETUO SOCORRO.docx",
+  "fecha_procesamiento": "2025-12-06"
+}
+
+

@@ -1,0 +1,40 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "EDWIN JOSE CAÑATE GONZALEZ",
+  "programa": "TEI - TET - TCPI",
+  "facultad": "FACI",
+  "nombre_actividad": "VISITA I.E. SAN FRANCISCO DE ASÍS",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "GESTIÓN DE CONVENIO CON I.E. SAN FRANCISCO DE ASÍS",
+  "numero_participantes": {
+    "estudiantes": "",
+    "docentes": "",
+    "externos": "2",
+    "administrativos": "3",
+    "egresados": ""
+  },
+  "descripcion_actividad": "La actividad consiste en la gestión y formalización de un convenio interinstitucional entre la Corporación Universitaria Unitecnar y la Institución Educativa San Francisco de Asís, con el fin de fortalecer la cooperación académica, social y tecnológica. Este convenio busca generar espacios de formación, prácticas, proyectos conjuntos y acompañamiento que contribuyan al desarrollo educativo y profesional de los estudiantes de ambas instituciones, promoviendo el intercambio de conocimientos, recursos y experiencias.",
+  "objetivo_general": "Establecer un convenio interinstitucional que fomente la colaboración académica, científica y tecnológica entre Unitecnar y la Institución Educativa San Francisco de Asís, orientado al fortalecimiento de la formación integral y el desarrollo de proyectos educativos conjuntos.",
+  "objetivos_especificos": [
+    "Diseñar e implementar programas y actividades académicas que beneficien a estudiantes y docentes de ambas instituciones.",
+    "Promover espacios de formación complementaria, prácticas pedagógicas y proyectos de innovación educativa.",
+    "Fortalecer el vínculo universidad–escuela mediante acciones conjuntas que contribuyan al desarrollo social y comunitario."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Los participantes comprenden la importancia de la cooperación interinstitucional como estrategia para fortalecer procesos formativos.",
+    "Se desarrollan competencias de gestión, liderazgo y trabajo colaborativo en el contexto educativo.",
+    "Se promueve el diseño y ejecución de proyectos conjuntos que impacten positivamente en la calidad educativa y el desarrollo comunitario."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "No aplica",
+  "rubricas_evaluacion": "No aplica",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe Visita Institucion Educativa San fFrancisco de Asis.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

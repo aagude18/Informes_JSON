@@ -1,0 +1,36 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "Edwin Cañate - UNITECNAR",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Proceso de Fabricación de Queso en Atmósfera Controlada Aplicando Efecto Hall",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Edwin Cañate - UNITECNAR",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La investigación plantea la aplicación combinada de campos eléctricos y magnéticos en cantidades definidas para analizar el impacto energético y de calidad en el proceso de elaboración de queso. Este estudio experimental se centra en el control del campo electromagnético y su efecto en la modificación del pH de la leche, contribuyendo con aportes significativos al tratamiento de la leche, la seguridad alimentaria y la calidad final del producto.",
+  "objetivo_general": "Aplicar campos electromagnéticos en el proceso de modificación del pH en la elaboración del queso.",
+  "objetivos_especificos": [
+    "Conocer los procesos bioquímicos de fermentación del queso con campos electromagnéticos.",
+    "Analizar los efectos del campo eléctrico y del campo magnético en la leche entera.",
+    "Caracterizar la medición del pH en los quesos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Manejo de los conceptos básicos de electromagnetismo y su influencia en el pH de productos alimenticios, comprendiendo cómo los campos eléctricos y magnéticos pueden alterar propiedades químicas y fisicoquímicas de los alimentos.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Revisión bibliográfica (efecto Hall, desestabilización iónica y coagulación de la leche). Diseño del prototipo de investigación. Construcción del prototipo y automatización del efecto Hall. Análisis de resultados y elaboración de un artículo de investigación.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Proceso De Fabricación De Queso En Atmósfera Controlada Aplicando Efecto Hall 105.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

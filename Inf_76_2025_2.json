@@ -1,0 +1,36 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA / YOSSELY ARIAS / EDWIN CAÑATE",
+  "programa": "INGENIERÍA DE SISTEMAS / INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "LOS UNIVERSITARIOS ANTE LA IA: UN ESTUDIO SOBRE LA ACEPTACIÓN TECNOLÓGICA",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Itzel Morales Hernández - Universidad Anáhuac Veracruz",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "10",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad se desarrolló en torno a la ponencia 'Los universitarios ante la IA: un estudio sobre la aceptación tecnológica', presentada por Itzel Montserrat Morales Hernández, de la Universidad Anáhuac Veracruz. Los estudiantes analizaron cómo los universitarios perciben y adoptan el uso de la Inteligencia Artificial (IA) en su proceso formativo. Se discutieron aspectos como nivel de conocimiento sobre IA, herramientas utilizadas, beneficios académicos, riesgos percibidos y grado de confianza. El análisis se realizó bajo el marco del modelo TAM, que estudia la aceptación tecnológica desde la utilidad y facilidad de uso percibida.",
+  "objetivo_general": "Analizar la percepción y aceptación de la Inteligencia Artificial por parte de los estudiantes universitarios, basándose en el estudio presentado por la ponente Itzel Montserrat Morales Hernández, con el fin de comprender su impacto en el ámbito educativo.",
+  "objetivos_especificos": [
+    "Identificar, a partir del modelo TAM, la percepción de utilidad y facilidad de uso de la inteligencia artificial por parte de los estudiantes.",
+    "Determinar el nivel de aceptación tecnológica e intención de uso de la IA en actividades académicas como trabajos, estudio autónomo y proyectos.",
+    "Analizar oportunidades y desafíos percibidos por los estudiantes frente al uso de la IA en su proceso formativo, considerando dimensiones académicas, éticas y pedagógicas."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante comprende y analiza de manera crítica la percepción, aceptación y uso de la Inteligencia Artificial en el contexto universitario. Aplica los fundamentos del modelo TAM para identificar factores que influyen en la adopción tecnológica y evalúa beneficios, riesgos y desafíos asociados al uso de IA, proponiendo estrategias para su implementación ética y responsable.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Análisis individual, preguntas orales, discusión guiada, debate en plenaria, foro reflexivo y propuesta grupal.",
+  "rubricas_evaluacion": "La evaluación se basa en tres criterios: análisis individual (interpretación crítica del estudio y uso del modelo TAM), participación en discusión guiada (claridad, pertinencia y argumentación) y propuesta grupal (coherencia, viabilidad, originalidad, fundamento ético y colaboración).",
+  "evidencias": "",
+  "archivo_fuente": "UN ESTUDIO SOBRE LA ACEPTACION TECNOLOGICA.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

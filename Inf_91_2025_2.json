@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "TORNEO DE ROBOTICA UNITECNAR 2025",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Evento Cultural, Otros",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "UNITECNAR - EXPOTECNOLOGÍA",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "4",
+    "externos": "2",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Torneo de Robótica UNITECNAR 2025 se desarrolló en las instalaciones de UNITECNAR como un espacio académico, competitivo y colaborativo orientado al fortalecimiento de habilidades STEAM. Participaron instituciones como la Universidad San Buenaventura (USB), el Tecnológico Comfenalco y el Colegio Soledad Román de Núñez, junto con el equipo SIRATEC UNITECNAR, quienes realizaron demostraciones, presentaciones técnicas y actividades formativas en diseño, programación, ensamblaje y resolución de retos con robots autónomos y teleoperados.",
+  "objetivo_general": "Fomentar el aprendizaje práctico de la robótica mediante la participación en competencias formativas que integren diseño, programación y solución de problemas tecnológicos en un entorno colaborativo.",
+  "objetivos_especificos": [
+    "Desarrollar prototipos robóticos capaces de superar desafíos de precisión, velocidad o automatización, aplicando conocimientos adquiridos y compartiendo experiencias con instituciones participantes como USB, Tecnológico Comfenalco y Colegio Soledad Román de Núñez."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante diseña y configura un robot funcional capaz de responder a los retos del torneo, aplicando principios de programación, mecánica y electrónica, demostrando innovación, trabajo en equipo y habilidades de resolución de problemas.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa durante el diseño, pruebas y mejoras del robot; evaluación reflexiva sobre el desempeño del equipo; y valoración de evidencias académicas como registro técnico, desempeño en el torneo y presentación final.",
+  "rubricas_evaluacion": "Se evalúa funcionalidad del robot frente a los retos, calidad del diseño y programación, nivel de innovación del prototipo, claridad y rigor de la evidencia técnica, participación activa en el torneo, trabajo colaborativo y capacidad de reflexión sobre fortalezas y oportunidades de mejora.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - TORNEO DE ROBOTICA UNITECNAR 2025.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

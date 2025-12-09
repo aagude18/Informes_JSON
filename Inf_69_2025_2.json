@@ -1,0 +1,35 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESÚS BLANCO FONSECA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Taller - Descubriendo el Poder de Python",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Steven Morales Meza – Ingeniero de Datos, IPS MIRED Barranquilla",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El taller 'Descubriendo el Poder de Python' se desarrolló como un espacio práctico de aprendizaje dirigido a estudiantes y docentes interesados en introducirse en el lenguaje de programación Python. A través de ejercicios guiados y demostraciones interactivas, los participantes exploraron los fundamentos del lenguaje, su sintaxis y su enorme aplicabilidad en áreas como ciencia de datos, inteligencia artificial, automatización y desarrollo web. El taller fortaleció competencias digitales esenciales, fomentando la creatividad, el pensamiento lógico y la capacidad de resolver problemas reales mediante programación.",
+  "objetivo_general": "Brindar a los participantes los conocimientos y habilidades básicas necesarias para comprender y utilizar el lenguaje de programación Python como herramienta versátil en la resolución de problemas, análisis de datos y desarrollo de proyectos académicos y tecnológicos, fortaleciendo su pensamiento lógico y competencias digitales.",
+  "objetivos_especificos": [
+    "Aplicar los fundamentos del lenguaje de programación Python en ejercicios prácticos que potencien el desarrollo del pensamiento lógico.",
+    "Fortalecer competencias digitales mediante el uso de herramientas básicas del lenguaje Python en contextos académicos y profesionales."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes adquirieron conocimientos básicos sobre la sintaxis y estructura de Python, aplicando funciones y herramientas fundamentales en ejercicios y retos prácticos. Comprendieron la lógica detrás del desarrollo de programas sencillos, fortaleciendo su pensamiento computacional y su capacidad para utilizar Python en proyectos académicos o tecnológicos.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se basó en ejercicios prácticos guiados, elaboración de pequeños proyectos, observación directa de la participación activa, actividades colaborativas, autoevaluación final y registro de entregas digitales de código desarrollado durante el taller.",
+  "rubricas_evaluacion": "La rúbrica evalúa: comprensión de conceptos básicos de Python, aplicación práctica en ejercicios y proyectos, participación activa durante el taller y reflexión sobre el aprendizaje. Cada criterio se califica en niveles: excelente, satisfactorio, básico y en proceso, considerando precisión en el código, capacidad de resolución de problemas, colaboración y comprensión de la aplicabilidad del lenguaje.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios  - Taller - Descubriendo el Poder de PHYTON .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

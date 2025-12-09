@@ -1,0 +1,36 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "JHON JAIRO MENDOZA AVILEZ",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER – CONCEPTOS BÁSICOS DE PROBABILIDAD Y SU APLICACIÓN EN SITUACIONES REALES",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "HUBER DE JESUS BUENO OSPINO",
+  "numero_participantes": {
+    "estudiantes": "38",
+    "docentes": "2",
+    "externos": "1",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "El taller práctico 'Conceptos Básicos de la Probabilidad y su Aplicación en Situaciones Reales' fue realizado en el salón de audiovisuales de UNITECNAR, dirigido a estudiantes de ingeniería industrial y de sistemas. La actividad enseñó fundamentos de probabilidad, ejemplos aplicados en ingeniería y herramientas para la toma de decisiones en contextos con incertidumbre.",
+  "objetivo_general": "Capacitar a los estudiantes en la comprensión y aplicación de los conceptos básicos de probabilidad en situaciones reales de ingeniería, brindando herramientas para analizar el azar y tomar decisiones efectivas bajo incertidumbre.",
+  "objetivos_especificos": [
+    "Comprender los fundamentos teóricos de la probabilidad, incluyendo espacio muestral, eventos, axiomas y teoremas básicos.",
+    "Analizar y resolver problemas prácticos de ingeniería mediante modelos probabilísticos aplicados a situaciones reales.",
+    "Desarrollar habilidades para la toma de decisiones evaluando riesgos e incertidumbre mediante herramientas probabilísticas."
+  ],
+  "resultados_aprendizaje_estudiantes": "Capaces de aplicar los principios de la probabilidad para calcular eventos específicos y analizar diferentes escenarios en contextos de ingeniería.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Aplicación de los conceptos aprendidos para calcular probabilidades de eventos específicos en casos prácticos presentados durante el taller.",
+  "rubricas_evaluacion": "Se evaluó mediante un ejercicio aplicado usando un escenario de carrera con 5 caballos, midiendo comprensión de eventos, complementos, uniones, independencia y resolución lógica de problemas.",
+  "evidencias": "Fotos, listado de asistencia y/o códigos QR si hubo registro virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (6) (2).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

@@ -1,0 +1,37 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO – ALEXANDER CASTELLON",
+  "programa": "TODOS",
+  "facultad": "FACI",
+  "nombre_actividad": "Charla a beneficiarias del ICBF (Presentación de la oferta académica, importancia de estudiar en UNITECNAR y cobertura del convenio interinstitucional)",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del convenio interinstitucional entre UNITECNAR y el Instituto Colombiano de Bienestar Familiar (ICBF), se desarrolló una charla dirigida a beneficiarias del programa. El objetivo fue socializar la oferta académica, resaltar la importancia de continuar con estudios superiores y explicar los beneficios y la cobertura del convenio como herramienta para el acceso a la educación superior y la transformación social.",
+  "objetivo_general": "Socializar con las beneficiarias del ICBF la oferta académica y las ventajas de estudiar en UNITECNAR, destacando los beneficios del convenio interinstitucional como mecanismo de inclusión y acceso a la educación superior.",
+  "objetivos_especificos": [
+    "Presentar los programas académicos de UNITECNAR en sus diferentes modalidades y niveles de formación.",
+    "Sensibilizar sobre la importancia de la educación superior como motor de crecimiento personal, profesional y social.",
+    "Explicar el alcance y beneficios del convenio interinstitucional entre UNITECNAR e ICBF.",
+    "Motivar la vinculación de las participantes a los programas académicos ofertados, fortaleciendo sus proyectos de vida."
+  ],
+  "resultados_aprendizaje_estudiantes": "",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Formato informe- charla beneficiarias del ICBF.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

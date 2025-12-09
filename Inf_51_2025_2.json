@@ -1,0 +1,36 @@
+{
+  "mes": "08",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "INGENIERÍA DE SISTEMAS, INGENIERÍA ELECTRÓNICA, INGENIERÍA INDUSTRIAL, TECNOLOGÍA EN ELECTRICIDAD INDUSTRIAL",
+  "facultad": "CIENCIAS DE LA INGENIERÍA",
+  "nombre_actividad": "MISIÓN ACADÉMICA SALIENTE A BARRANQUILLA",
+  "tipo_actividad": "Ruta Académica",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Saliente",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "ACOFI - COPNIA",
+  "numero_participantes": {
+    "estudiantes": "7",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Los consejos profesionales de ingeniería, topografía y geología han consolidado una trayectoria de ocho años con la realización de cuatro congresos, reconocidos por promover la responsabilidad y los valores éticos en el ejercicio profesional. En 2025 se desarrolló la quinta edición del Congreso Internacional de Ética Profesional en Ingeniería, Topografía y Geología bajo el lema 'Ética y valores para una sociedad en transformación'. El evento se llevó a cabo del 26 al 28 de agosto en diferentes ciudades de la región Caribe. La Facultad de Ciencias de la Ingeniería de Unitecnar participó en la jornada magistral realizada el 28 de agosto en Barranquilla, con la asistencia de siete estudiantes, fortaleciendo su formación ética y profesional.",
+  "objetivo_general": "Fortalecer las competencias profesionales de los estudiantes mediante una jornada de movilidad académica que incluyó la participación en el V Congreso Internacional de Ética Profesional en Ingeniería, promoviendo el aprendizaje experiencial y el acercamiento al entorno laboral real.",
+  "objetivos_especificos": [
+    "Apropiarse de forma responsable y ética de los valores en el ámbito profesional y académico.",
+    "Identificar los valores fundamentales que deben guiar la práctica profesional.",
+    "Fomentar la interacción con profesionales del sector y otras instituciones educativas, ampliando la visión del entorno laboral."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes fortalecieron sus competencias profesionales reflexionando sobre el comportamiento ético esperado en el ejercicio de la ingeniería. Reconocieron los valores fundamentales que orientan la práctica profesional e integraron conocimientos teóricos con experiencias reales del entorno laboral.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se realizó mediante observación directa, participación activa en las actividades y retroalimentación al finalizar. Además, los estudiantes realizaron autoevaluación y coevaluación mediante una encuesta de reflexión centrada en los aprendizajes obtenidos.",
+  "rubricas_evaluacion": "Criterios con niveles 1 a 4: comprensión de la infraestructura de redes; aplicación práctica en programación Arduino; participación y trabajo en equipo. Nivel 4 corresponde al dominio avanzado; nivel 1 corresponde a desempeño bajo.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003_Movilidad Nacional - ACOFI_COPNIA-2025-2.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

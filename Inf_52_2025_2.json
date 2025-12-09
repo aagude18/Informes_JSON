@@ -1,0 +1,40 @@
+{
+  "mes": "08",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS",
+  "programa": "INGENIERÍA DE SISTEMAS, INGENIERÍA ELECTRÓNICA, INGENIERÍA INDUSTRIAL, TECNOLOGÍA EN ELECTRICIDAD INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "V Congreso Internacional de Ética",
+  "tipo_actividad": "Congreso",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "ACOFI – COPNIA",
+  "numero_participantes": {
+    "estudiantes": "7",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del V Congreso Internacional de Ética en Ingeniería, Topografía y Geología, estudiantes, docentes y profesionales se reunieron en un escenario académico de gran relevancia para fortalecer la formación ética en estas disciplinas. El congreso promovió la reflexión interdisciplinaria sobre los retos éticos que enfrenta la sociedad y el papel del ejercicio responsable de las profesiones en el desarrollo sostenible. ACOFI y COPNIA respaldaron el evento, aportando legitimidad y fortaleciendo el compromiso con la formación integral en ingeniería.",
+  "objetivo_general": "Fortalecer la formación ética en la ingeniería, la topografía y la geología, promoviendo la reflexión interdisciplinaria sobre el ejercicio responsable de estas profesiones y su aporte al desarrollo sostenible, con el acompañamiento de ACOFI y COPNIA.",
+  "objetivos_especificos": [
+    "Propiciar espacios de reflexión interdisciplinaria sobre los retos éticos que enfrenta la ingeniería, la topografía y la geología.",
+    "Fortalecer la articulación entre la academia y el ejercicio profesional, destacando el compromiso ético en la práctica de estas disciplinas.",
+    "Visibilizar el papel de instituciones como Unitecnar, ACOFI y COPNIA en la promoción de una formación integral orientada al desarrollo sostenible."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Reconocimiento de la importancia de la ética profesional en ingeniería, topografía y geología.",
+    "Análisis crítico de los retos actuales y reflexión sobre la integración de criterios éticos en la toma de decisiones.",
+    "Identificación del rol de instituciones académicas y gremiales en la formación integral orientada al desarrollo sostenible."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La metodología se basó en participación activa durante el congreso, intervención en espacios de diálogo, preguntas y debates. Se promovieron reflexiones sobre la aplicación de los temas en la vida profesional, evaluando el nivel de comprensión mediante aportes y análisis crítico.",
+  "rubricas_evaluacion": "Criterios: (1) Participación activa: excelente, satisfactorio, por mejorar. (2) Reflexión personal y profesional: excelente, satisfactorio, por mejorar. (3) Trabajo colaborativo y coevaluación: excelente, satisfactorio, por mejorar.",
+  "evidencias": "",
+  "archivo_fuente": "Informe de actividades - v Congreso de etica.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CAPACITACIÓN A ICBF",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento 'Legado UNITECNAR: Capacitación a ICBF' fue impartido por el egresado Alexander Agudelo como parte del compromiso institucional con el sector social. El propósito fue proporcionar conocimientos prácticos y herramientas aplicables a las funciones de los funcionarios del ICBF, fortaleciendo la gestión institucional y promoviendo el aprendizaje continuo.",
+  "objetivo_general": "Promover la apropiación de la educación STEM+ como estrategia pedagógica innovadora para el fortalecimiento de competencias científicas, tecnológicas y transversales.",
+  "objetivos_especificos": [
+    "Proporcionar conocimientos aplicables al contexto laboral de los funcionarios del ICBF.",
+    "Favorecer la apropiación de buenas prácticas en el desarrollo de sus funciones.",
+    "Promover el aprendizaje colaborativo y el intercambio de experiencias."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes reconocieron la importancia de la capacitación para el fortalecimiento institucional; identificaron prácticas aplicables en su labor; participaron activamente en las actividades propuestas.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Reconocimiento de la relevancia del aprendizaje STEM+; identificación de estrategias aplicables; participación activa; fortalecimiento del sentido de pertenencia mediante metodologías participativas.",
+  "rubricas_evaluacion": "Comprensión conceptual, identificación de aplicaciones prácticas, y participación activa. Evidenciada mediante respuestas a preguntas orientadoras, ejemplos mencionados y disposición a intervenir.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "OK Formato Informe de actividades de funcionarios CAPACITACION A ICBF.docx",
+  "fecha_procesamiento": "2025-12-05"
+}

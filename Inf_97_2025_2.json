@@ -1,0 +1,43 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Congreso de Tecnologías Disruptivas - Corpo Academic",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Otros",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "CORPO ACADEMIC",
+  "numero_participantes": {
+    "estudiantes": "180",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Congreso de Tecnologías Disruptivas, realizado en UNITECNAR en alianza con Corpo Academic, tuvo como finalidad acercar a la comunidad estudiantil —con especial énfasis en población vulnerable— a las tendencias tecnológicas emergentes que están transformando el sector productivo. Durante el evento se desarrollaron conferencias, demostraciones y espacios de interacción sobre inteligencia artificial, robótica, ciberseguridad, automatización, ciencia de datos y transformación digital. La actividad buscó fortalecer la orientación vocacional, la apropiación tecnológica y la comprensión de los retos que enfrentarán los futuros profesionales del sector TIC.",
+  "objetivo_general": "Fortalecer las competencias tecnológicas de los estudiantes y acercar a población vulnerable a las tendencias disruptivas del sector TIC mediante conferencias y actividades formativas desarrolladas en alianza con Corpo Academic, promoviendo la apropiación tecnológica y el conocimiento de la oferta académica de UNITECNAR.",
+  "objetivos_especificos": [
+    "Socializar las principales tecnologías disruptivas que impactan a las industrias y al entorno social.",
+    "Motivar a los estudiantes a continuar su formación profesional en áreas tecnológicas mediante la presentación de la oferta académica institucional.",
+    "Promover la inclusión educativa a través de actividades formativas dirigidas a comunidades en condición de vulnerabilidad.",
+    "Generar espacios de interacción entre estudiantes, docentes y expertos del sector tecnológico.",
+    "Sensibilizar a los asistentes sobre los retos futuros en materia de innovación, digitalización y transformación tecnológica."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes reconocen las tecnologías emergentes que están transformando los sectores productivos, identifican sus aplicaciones y comprenden la importancia de prepararse profesionalmente para asumir los desafíos derivados de la transformación digital.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": [
+    "Observación directa de la participación en las conferencias.",
+    "Registro de asistencia y seguimiento a intervenciones.",
+    "Aplicación de encuesta de percepción posterior al evento.",
+    "Actividad diagnóstica breve mediante preguntas sobre los temas abordados."
+  ],
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - Tecnologias Diruptivas a población vulnerable.docx",
+  "fecha_procesamiento": "2025-12-08"
+}

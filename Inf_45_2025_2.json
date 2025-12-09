@@ -1,0 +1,42 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "TEI - TET - TCPI",
+  "facultad": "FACI",
+  "nombre_actividad": "CARIBE POTENCIA ENERGÉTICA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "FUNDACIÓN UNIVERSITARIA LOS LIBERTADORES",
+  "numero_participantes": {
+    "estudiantes": "8",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT) se llevó a cabo la conferencia 'Caribe Potencia Energética', un espacio de reflexión sobre los desafíos y oportunidades del sector energético en la región Caribe. La actividad abordó temáticas relacionadas con sostenibilidad, energías renovables, aprovechamiento de recursos naturales y estrategias para convertir al Caribe en un referente en gestión energética. Los asistentes comprendieron la importancia de la ingeniería y la innovación como motores de transformación del territorio.",
+  "objetivo_general": "Fortalecer el conocimiento de los estudiantes en torno al potencial energético del Caribe, destacando la importancia de la innovación y la sostenibilidad en el desarrollo de proyectos de ingeniería.",
+  "objetivos_especificos": [
+    "Exponer el panorama actual del sector energético en la región Caribe.",
+    "Analizar los beneficios de la transición hacia energías renovables y limpias.",
+    "Identificar oportunidades de innovación tecnológica en la producción y uso de energía.",
+    "Motivar a los estudiantes a vincularse en proyectos de desarrollo sostenible."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Reconocer los retos energéticos que enfrenta la región Caribe.",
+    "Comprender la importancia de diversificar las fuentes de energía.",
+    "Relacionar la innovación tecnológica con el impulso a la sostenibilidad.",
+    "Valorar el papel de la ingeniería en el diseño de soluciones energéticas para el futuro."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Participación activa y ejercicio de retroalimentación donde los asistentes expresaron las ideas más relevantes aprendidas, permitiendo verificar comprensión y apropiación.",
+  "rubricas_evaluacion": "Criterios: entendimiento del contexto energético regional, identificación de soluciones sostenibles, nivel de participación y capacidad de reflexión. Evidencia recopilada mediante comentarios y aportes de los estudiantes.",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe CARIBE POTENCIA ENERGÉTICA V5  (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

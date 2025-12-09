@@ -1,0 +1,37 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESÚS BLANCO FONSECA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Open Science Summit – Ciencia Abierta e Inteligencia Artificial: Transformando el Futuro del Conocimiento en las Instituciones de Educación Superior",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "RIESCAR – Red de Instituciones de Educación Superior",
+  "numero_participantes": {
+    "estudiantes": "5",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Open Science Summit – Ciencia Abierta e Inteligencia Artificial es un encuentro académico orientado a promover el diálogo, la reflexión y el intercambio de experiencias relacionadas con los desafíos y oportunidades de la Ciencia Abierta y la Inteligencia Artificial en el ámbito universitario. El evento reúne a investigadores, docentes, estudiantes y gestores académicos para compartir estrategias, proyectos y prácticas que fortalecen la apertura, transparencia y colaboración en la producción científica. A través de conferencias, paneles de discusión y espacios interactivos, se abordan temas como acceso abierto, ética en el manejo de datos, uso responsable de la IA y transformaciones pedagógicas derivadas de estas tecnologías emergentes.",
+  "objetivo_general": "Promover un espacio de intercambio, reflexión y aprendizaje colaborativo sobre el impacto de la Ciencia Abierta y la Inteligencia Artificial en la transformación del conocimiento dentro de las Instituciones de Educación Superior, fomentando prácticas académicas transparentes, éticas, inclusivas e innovadoras.",
+  "objetivos_especificos": [
+    "Analizar el impacto de la Ciencia Abierta y la Inteligencia Artificial en el ámbito universitario.",
+    "Fomentar la participación de docentes y estudiantes en la construcción colaborativa, ética e innovadora del conocimiento científico.",
+    "Promover prácticas académicas basadas en apertura, transparencia y colaboración.",
+    "Estimular el desarrollo de capacidades digitales y el uso responsable de tecnologías emergentes en procesos académicos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes fortalecieron su comprensión sobre los principios de la Ciencia Abierta y el uso responsable de la Inteligencia Artificial en contextos académicos y científicos. Identificaron cómo estas herramientas transforman los procesos de investigación, docencia y gestión del conocimiento, reconociendo la importancia de la transparencia, ética y colaboración en la producción de saberes.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación práctica mediante actividades grupales, análisis de aplicaciones reales de Ciencia Abierta e IA y elaboración de propuestas breves. Evaluación formativa a través de observación directa de la participación y discusiones. Evaluación reflexiva mediante autoevaluación final sobre aprendizajes y relevancia para la práctica académica. Evidencias académicas: registros de participación, reflexiones y sistematización de conclusiones.",
+  "rubricas_evaluacion": "La evaluación combina criterios prácticos, formativos y reflexivos que valoran: participación activa, comprensión conceptual, identificación de aplicaciones reales de Ciencia Abierta e IA, calidad de propuestas presentadas, profundidad de la reflexión y aportes realizados en los espacios de discusión.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios  - Open Science Summit – Ciencia Abierta e Inteligencia Artificial .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

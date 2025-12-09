@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLON",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "CÁTEDRA VIRTUAL DE ÉTICA EN INGENIERÍA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Saliente",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "COPNIA",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en la participación y análisis de la Cátedra Virtual de Ética en Ingeniería, ofrecida como parte de los lineamientos establecidos por el COPNIA. Los estudiantes revisan principios, deberes y responsabilidades que regulan el ejercicio ético de la ingeniería en Colombia, desarrollando una reflexión crítica sobre la importancia de la actuación profesional responsable y su aplicación en situaciones reales.",
+  "objetivo_general": "Comprender la importancia de la ética profesional en la ingeniería mediante el estudio de la Cátedra Virtual de Ética establecida por el COPNIA y su aplicación en la formación de los futuros ingenieros de UNITECNAR.",
+  "objetivos_especificos": [
+    "Analizar los principios éticos y normativos presentados en la cátedra y aplicarlos a un caso real o hipotético de la ingeniería, evaluando las implicaciones y responsabilidades del profesional."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante reconoce e interpreta los principios éticos, deberes y responsabilidades del ingeniero según los lineamientos del COPNIA, aplicándolos al análisis de situaciones reales o hipotéticas y demostrando comprensión del ejercicio ético y responsable de la profesión.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante revisión del análisis basado en la cátedra; evaluación reflexiva valorando la capacidad crítica; y verificación de evidencias académicas como informe o reflexión final.",
+  "rubricas_evaluacion": "La rúbrica evalúa identificación y explicación de principios éticos del COPNIA, profundidad del análisis aplicado, solidez de la postura ética, coherencia argumentativa, calidad del uso de fuentes normativas y presentación general del informe.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - CATEDRA VIRTUAL DE ETICA EN INGENIERIA.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

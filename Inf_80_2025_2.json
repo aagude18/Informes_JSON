@@ -1,0 +1,34 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "Lorena Baquero - Zasca Metalmecánico",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Proyecto Zasca Metalmecánico",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Lorena Baquero - Zasca Metalmecánico",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "10",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "ZASCA Metalmecánico es una iniciativa orientada al fortalecimiento del sector metalmecánico mediante procesos de formación, diseño y fabricación de componentes metálicos. La actividad promueve la innovación, la eficiencia y el desarrollo tecnológico en los procesos industriales, contribuyendo al mejoramiento de la productividad y la competitividad del sector.",
+  "objetivo_general": "Fortalecer el sector metalmecánico mediante la implementación de procesos formativos y productivos que impulsen el diseño, la fabricación y el mantenimiento de componentes metálicos, promoviendo la innovación, la eficiencia y el desarrollo tecnológico industrial.",
+  "objetivos_especificos": [
+    "Desarrollar competencias técnicas en el manejo de maquinaria y procesos metalmecánicos para garantizar la fabricación segura, precisa y eficiente de componentes industriales."
+  ],
+  "resultados_aprendizaje_estudiantes": "Estudios de caso en empresas del sector metalmecánico aplicando herramientas de innovación como Lean Manufacturing, automatización, CAD/CAM y mantenimiento predictivo, identificando problemas, evaluando soluciones y evidenciando mejoras en productividad, calidad y eficiencia operativa.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Identificación de problemas, evaluación de soluciones aplicadas y análisis de evidencias de mejoras en procesos metalmecánicos.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Proyecto Zasca Metalmecánico 104.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

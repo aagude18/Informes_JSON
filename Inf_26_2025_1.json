@@ -1,0 +1,36 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "JHON JAIRO MENDOZA AVILEZ",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "SALIDA DE CAMPO A ECM TRAINING CENTER S.A.S. – CHARLA SOBRE SEGURIDAD EN PROCESOS INDUSTRIALES",
+  "tipo_actividad": "Ruta / Misión Académica",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "ECM TRAINING CENTER S.A.S.",
+  "numero_participantes": {
+    "estudiantes": "12",
+    "docentes": "1",
+    "externos": "1",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "En el marco del Día Internacional de la Seguridad y Salud en el Trabajo, los estudiantes de Ingeniería Industrial participaron en una salida académica a ECM Training Center S.A.S., empresa especializada en entrenamiento para tareas de alto riesgo. El instructor Miguel Meza impartió una charla sobre la criticidad de la seguridad en procesos industriales, incluyendo prevención de accidentes, identificación de peligros y medidas de control. La visita permitió a los estudiantes observar un entorno real de entrenamiento y comprender la aplicación práctica de los conceptos vistos en clase.",
+  "objetivo_general": "Fortalecer la comprensión de los estudiantes sobre la importancia de la seguridad en los procesos industriales y su aplicación práctica en entornos de alto riesgo.",
+  "objetivos_especificos": [
+    "Identificar los principales riesgos asociados a tareas de alto riesgo en entornos industriales.",
+    "Comprender la importancia de la normativa y los procedimientos de seguridad en la prevención de accidentes laborales.",
+    "Fomentar una cultura de seguridad proactiva entre los futuros ingenieros industriales."
+  ],
+  "resultados_aprendizaje_estudiantes": "Reconocen la criticidad de la gestión de la seguridad en procesos industriales, identifican peligros relevantes y comprenden la importancia de los procedimientos preventivos para su futura práctica profesional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa durante la visita, análisis de las explicaciones brindadas por el instructor y reflexión posterior sobre la aplicación de normativas y prácticas seguras en procesos industriales.",
+  "rubricas_evaluacion": "Comprensión de riesgos explicados; capacidad para relacionar conceptos teóricos con la práctica; participación activa durante la charla; claridad en la reflexión escrita posterior.",
+  "evidencias": "Registros fotográficos, listados de asistencia, notas de campo y registros de la actividad.",
+  "archivo_fuente": "Informe salida EMC formato v5.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

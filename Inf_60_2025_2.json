@@ -1,0 +1,36 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS",
+  "programa": "INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "VISITA INSTITUCIÓN EDUCATIVA TÉCNICA DE PASACABALLOS",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "INSTITUCIÓN EDUCATIVA TÉCNICA DE PASACABALLOS",
+  "numero_participantes": {
+    "estudiantes": "0",
+    "docentes": "1",
+    "externos": "1",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consistió en la visita a la Institución Educativa Técnica de Pasacaballos, con el objetivo de gestionar un convenio de cooperación interinstitucional con la Corporación Universitaria Unitecnar. Esta gestión busca fortalecer los procesos académicos, sociales y tecnológicos mediante el desarrollo de actividades conjuntas dirigidas a estudiantes y docentes de ambas instituciones.",
+  "objetivo_general": "Establecer actividades de cooperación interinstitucional entre la Corporación Universitaria Unitecnar y la Institución Educativa Técnica de Pasacaballos, orientadas a fortalecer los procesos académicos, sociales y tecnológicos mediante la realización de actividades conjuntas.",
+  "objetivos_especificos": [
+    "Diseñar y ejecutar espacios de formación y capacitación que potencien las competencias pedagógicas y profesionales del cuerpo docente.",
+    "Ofrecer a los estudiantes oportunidades de participación en talleres, proyectos y actividades prácticas que fortalezcan su aprendizaje y desarrollo integral.",
+    "Promover el intercambio de recursos, experiencias y conocimientos entre ambas instituciones para generar impacto positivo en la comunidad educativa."
+  ],
+  "resultados_aprendizaje_estudiantes": "Se estableció un espacio de diálogo y articulación entre Unitecnar y la Institución Educativa Técnica de Pasacaballos orientado a la construcción de un convenio de cooperación. Se reconoció el potencial de unir esfuerzos para desarrollar proyectos académicos, sociales y tecnológicos que beneficien a estudiantes y docentes, proyectando a ambas instituciones en la comunidad.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "N/A",
+  "rubricas_evaluacion": "N/A",
+  "evidencias": "",
+  "archivo_fuente": "Acercamiento a IETP.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

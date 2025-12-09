@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Casos de aplicación de elementos finitos en la industria",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "José Martínez - UTB",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "4",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en analizar y reconocer diferentes casos reales donde el método de elementos finitos (MEF) es aplicado en la industria para resolver problemas estructurales, térmicos, mecánicos y de simulación avanzada. Los estudiantes investigan ejemplos en sectores como la industria automotriz, aeroespacial, civil, manufacturera y biomédica, identificando cómo el MEF permite optimizar diseños, mejorar la seguridad, reducir costos y predecir fallas. Posteriormente elaboran un informe o presentación donde explican el caso seleccionado, la importancia del MEF en su solución y el impacto en la eficiencia y calidad del producto o proceso industrial.",
+  "objetivo_general": "Analizar diferentes casos de aplicación del método de elementos finitos en la industria para comprender su importancia en la solución de problemas reales de diseño, simulación y optimización de sistemas y estructuras.",
+  "objetivos_especificos": [
+    "Identificar y describir un caso real de aplicación del método de elementos finitos en un sector industrial específico, explicando cómo esta herramienta contribuye a mejorar la eficiencia, seguridad y desempeño del producto o proceso analizado."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante analiza e interpreta un caso real de aplicación del método de elementos finitos en un sector industrial, explicando su función en la resolución de problemas de diseño, simulación u optimización, y demostrando comprensión de su impacto en la mejora del desempeño, la seguridad y la eficiencia de productos o procesos industriales.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa con retroalimentación continua; evaluación reflexiva del impacto del MEF en diseño, seguridad o eficiencia; evidencias académicas mediante informe, presentación o análisis técnico.",
+  "rubricas_evaluacion": "La rúbrica evalúa claridad en la explicación del caso seleccionado, comprensión técnica del problema industrial, precisión al describir cómo el MEF mejora diseño, desempeño o seguridad, calidad del análisis reflexivo, pertinencia de conclusiones, uso adecuado de fuentes, coherencia del informe o presentación, organización, redacción y sustentación.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - Casos de aplicación de elementos finitos en la industria.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

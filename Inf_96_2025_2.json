@@ -1,0 +1,41 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "IS, TS",
+  "facultad": "FACI",
+  "nombre_actividad": "CONFERENCIA: “TRANSFORMANDO NEGOCIOS TRADICIONALES EN LA ERA DIGITAL”",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "INSPEAKER",
+  "numero_participantes": {
+    "estudiantes": "77",
+    "docentes": "4",
+    "externos": "2",
+    "administrativos": "1",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 6 de noviembre se realizó la conferencia 'Transformando Negocios Tradicionales en la Era Digital' en el marco de Expotecnología 2025. Durante la sesión, se presentaron tendencias, estrategias y herramientas para que los negocios tradicionales puedan adaptarse a los entornos digitales, enfatizando el rol de la innovación, la presencia online y la tecnología para mejorar procesos y aumentar la competitividad. La conferencia fue orientada por los ingenieros Wilson Munive y Damián Barrios, de la empresa INSPEAKER, quienes compartieron experiencias y recomendaciones prácticas para impulsar ideas de negocio y migrarlas hacia modelos digitales sostenibles.",
+  "objetivo_general": "Brindar herramientas conceptuales y prácticas que permitan a los participantes comprender cómo transformar negocios tradicionales en modelos digitales exitosos mediante el uso estratégico de tecnologías emergentes, fomentando capacidades para innovar, emprender y adaptarse a los retos del entorno digital.",
+  "objetivos_especificos": [
+    "Identificar las principales tendencias, herramientas y tecnologías que impulsan la transformación digital en los modelos de negocio actuales.",
+    "Analizar casos y estrategias exitosas que permitan comprender cómo migrar de un negocio tradicional a uno totalmente digital.",
+    "Motivar y orientar a los participantes en la construcción de ideas innovadoras, fomentando competencias para emprender y escalar proyectos digitales mediante el acompañamiento de expertos."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Reconoce los conceptos fundamentales de la transformación digital y su impacto en los modelos de negocio.",
+    "Analiza estrategias y buenas prácticas presentadas por los conferencistas para migrar de un negocio tradicional a uno digital.",
+    "Evalúa las oportunidades que ofrecen las herramientas tecnológicas actuales para emprender o fortalecer proyectos digitales.",
+    "Aplica enfoques innovadores para replantear modelos de negocio en función del ecosistema digital."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología mixta con cuestionarios pre y post evento, evaluación de proyectos, talleres prácticos y observación directa de la participación activa en las actividades desarrolladas durante la conferencia.",
+  "rubricas_evaluacion": "Incluye evaluación por pares (docentes y estudiantes) y evaluación sumativa basada en criterios de comprensión conceptual, aplicación práctica, reflexión crítica, participación activa y creatividad, combinando elementos cualitativos y cuantitativos.",
+  "evidencias": "",
+  "archivo_fuente": "5.10 INFORME CONFERENCIA - TRANSFORMANDO NEGOCIOS TRADICIONALES EN LA ERA DIGITAL.docx",
+  "fecha_procesamiento": "2025-12-08"
+}

@@ -1,0 +1,40 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "EDWIN JOSE CAÑATE GONZALEZ",
+  "programa": "TEI - TET - TCPI",
+  "facultad": "FACI",
+  "nombre_actividad": "Visita I.E. San Francisco de Asís – Feria Empresarial",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Feria Empresarial con I.E. San Francisco de Asís",
+  "numero_participantes": {
+    "estudiantes": "",
+    "docentes": "",
+    "externos": "2",
+    "administrativos": "3",
+    "egresados": ""
+  },
+  "descripcion_actividad": "La Feria Empresarial de la Institución Educativa San Francisco de Asís fue un espacio de innovación y creatividad donde los estudiantes de la media técnica presentaron sus proyectos de emprendimiento tecnológico. Durante el evento se destacaron prototipos de casas inteligentes, sistemas de riego automatizados con sensores de humedad del suelo y control mediante ESP32 para la gestión hidráulica con bombas de agua. Asimismo, se presentaron sistemas de reconocimiento de colores aplicados a la clasificación de materiales plásticos reciclados, entre otros proyectos que reflejan el compromiso de los jóvenes con la tecnología, la sostenibilidad y el desarrollo empresarial.",
+  "objetivo_general": "Promover el desarrollo de competencias emprendedoras, tecnológicas y sostenibles en los estudiantes de la media técnica de la Institución Educativa San Francisco de Asís, mediante la exposición y socialización de proyectos innovadores en la Feria Empresarial.",
+  "objetivos_especificos": [
+    "Fomentar la aplicación de conocimientos técnicos en el diseño y desarrollo de prototipos tecnológicos como casas inteligentes, sistemas de riego automatizados y mecanismos de control con ESP32.",
+    "Impulsar la creatividad y el pensamiento crítico a través de la implementación de soluciones tecnológicas orientadas a la eficiencia energética, la automatización y el aprovechamiento de recursos naturales.",
+    "Fortalecer la conciencia ambiental y el espíritu emprendedor mediante proyectos de reconocimiento y clasificación de materiales reciclados, promoviendo la sostenibilidad y la innovación social."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Aplica principios de automatización y control en el diseño y funcionamiento de prototipos tecnológicos utilizando microcontroladores como el ESP32 y sensores de humedad del suelo.",
+    "Integra conocimientos interdisciplinarios del enfoque STEAM para desarrollar soluciones innovadoras orientadas al mejoramiento del entorno y la sostenibilidad.",
+    "Demuestra habilidades emprendedoras y comunicativas al socializar proyectos tecnológicos durante la Feria Empresarial, evidenciando liderazgo, trabajo en equipo y capacidad para presentar ideas con impacto social y productivo."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación por competencias que incluye observación directa de prototipos, rúbricas de desempeño, bitácoras de proceso, presentación oral, listas de cotejo, autoevaluación y coevaluación.",
+  "rubricas_evaluacion": "Rúbricas de desempeño, portafolio de evidencias, autoevaluación y coevaluación, encuestas de percepción y retroalimentación.",
+  "evidencias": "",
+  "archivo_fuente": "2_FERIA EMPRESARIAL Institucion Educativa San Francisco de Asis_FERIA EMPRESARIAL.doc",
+  "fecha_procesamiento": "2025-12-07"
+}

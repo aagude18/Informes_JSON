@@ -1,0 +1,38 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "CAMILO JOSE MOLINA GUERRERO",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "WORKSHOP INTERINSTITUCIONAL: INFRAESTRUCTURA Y TRANSPORTE REGIONAL (ITR)",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "Sí",
+  "area_extension": "Actividad Cultural",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Grupo Mover SAS",
+  "numero_participantes": {
+    "estudiantes": "15",
+    "docentes": "5",
+    "externos": "92",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del Workshop Interinstitucional: Infraestructura y Transporte Regional (ITR), UNITECNAR recibió a estudiantes de media técnica pertenecientes a instituciones educativas locales de los sectores de La Boquilla y Pasacaballos. La jornada buscó fortalecer conocimientos en temas de infraestructura y transporte, fomentar el intercambio de saberes y acercar a los estudiantes a experiencias académicas de nivel universitario.",
+  "objetivo_general": "Promover la proyección social de UNITECNAR mediante la realización del Workshop Interinstitucional: Infraestructura y Transporte Regional (ITR), fortaleciendo el vínculo con estudiantes de media técnica de instituciones educativas locales y motivándolos a continuar su formación profesional.",
+  "objetivos_especificos": [
+    "Fortalecer los lazos de cooperación entre UNITECNAR y las instituciones educativas locales.",
+    "Dar a conocer la oferta académica de UNITECNAR a los estudiantes de media técnica, incentivando su interés en continuar su formación profesional.",
+    "Sensibilizar a los estudiantes sobre la importancia de la infraestructura y el transporte regional en el desarrollo económico y social.",
+    "Brindar una experiencia académica práctica y cercana al entorno universitario.",
+    "Contribuir al posicionamiento de UNITECNAR como institución comprometida con el desarrollo regional."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes demostraron interés por continuar su formación profesional en UNITECNAR, participaron activamente y reconocieron la importancia de la infraestructura y el transporte regional para el desarrollo territorial.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Registro de asistencia y participación; encuestas de satisfacción; entrevistas breves a estudiantes y docentes; análisis del interés de matrícula mediante formularios de preinscripción; elaboración de informe final con resultados y recomendaciones.",
+  "rubricas_evaluacion": "Criterios evaluados: organización y logística del evento, participación de estudiantes, satisfacción de asistentes, impacto en intención de ingreso y claridad en la comunicación de oferta académica. Escala de desempeño: Excelente (4), Bueno (3), Aceptable (2), Deficiente (1).",
+  "evidencias": "Se deben agregar fotos, listados de asistencia, formularios de encuestas y registros de participación.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (6) (1).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

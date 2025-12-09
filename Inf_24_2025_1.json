@@ -1,0 +1,37 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "Alexander Castellón",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "Legado UNITECNAR: Taller en Inteligencia Artificial para Dummies",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El taller buscó acercar a los participantes a los conceptos fundamentales de la inteligencia artificial (IA) y sus aplicaciones en la vida cotidiana y profesional. dirigido por el docente Alexander Castellón e impartido por el egresado Luis Grau, permitió generar un espacio de formación, actualización y apropiación tecnológica orientado al fortalecimiento de competencias digitales.",
+  "objetivo_general": "Fomentar en los participantes el reconocimiento, comprensión y aplicación inicial de los fundamentos de la inteligencia artificial, promoviendo el interés por el aprendizaje continuo en esta área emergente.",
+  "objetivos_especificos": [
+    "Presentar de manera clara y sencilla los conceptos básicos de la inteligencia artificial.",
+    "Explicar las aplicaciones prácticas de la IA en diferentes contextos profesionales y sociales.",
+    "Motivar a los estudiantes y docentes hacia la investigación y el uso responsable de tecnologías basadas en IA."
+  ],
+  "resultados_aprendizaje_estudiantes": "Identifican los conceptos básicos de la inteligencia artificial, reconocen aplicaciones prácticas en distintos escenarios y muestran interés en seguir aprendiendo sobre esta tecnología.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa basada en participación activa, preguntas de retroalimentación oral y análisis de ejemplos prácticos desarrollados durante el taller.",
+  "rubricas_evaluacion": "Se evalúan tres criterios: comprensión de los conceptos trabajados, identificación de una aplicación práctica y participación activa. Estos aspectos se evidencian mediante preguntas orientadoras, ejemplos mencionados por los asistentes y disposición a intervenir con comentarios o inquietudes.",
+  "evidencias": "Fotos, listado de asistencia y evidencias de participación.",
+  "archivo_fuente": "OK Formato Informe de actividades de funcionarios Legado UNITECNAR Taller en Inteligencia Artificial para Dummies.docx",
+  "fecha_procesamiento": "2025-12-06"
+}
+

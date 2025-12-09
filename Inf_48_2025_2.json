@@ -1,0 +1,36 @@
+{
+  "mes": "08",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS – ALEXANDER AGUDELO",
+  "programa": "ELECTRÓNICA",
+  "facultad": "FACI",
+  "nombre_actividad": "Cierre del proyecto Jóvenes 4.0. Reconocimiento de la Facultad",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "18",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento “Jóvenes 4.0” se realizó en la Universidad Tecnológica de Bolívar como un escenario académico orientado a la divulgación de conocimientos sobre las tendencias de la Industria 4.0 y su impacto en la formación de futuros profesionales. Estudiantes y docentes de UNITECNAR participaron activamente, promoviendo el intercambio de experiencias y saberes con la comunidad anfitriona. Esta participación fortaleció competencias en áreas como automatización, IoT, inteligencia artificial y transformación digital, reafirmando el compromiso institucional con la innovación y la formación de talento para los retos del siglo XXI.",
+  "objetivo_general": "Fortalecer las competencias académicas y profesionales de los estudiantes del programa de Electrónica mediante la participación en el evento “Jóvenes 4.0”, promoviendo el intercambio de conocimientos y experiencias sobre las tendencias y aplicaciones de la Industria 4.0.",
+  "objetivos_especificos": [
+    "Promover la apropiación de conceptos y herramientas relacionados con la transformación digital, la automatización, el internet de las cosas (IoT) y la inteligencia artificial aplicados al ámbito industrial.",
+    "Fomentar la integración académica e institucional entre la Universidad Tecnológica de Bolívar y UNITECNAR, fortaleciendo redes de colaboración en investigación y docencia.",
+    "Impulsar la participación activa de los estudiantes de Electrónica en espacios de formación y discusión sobre los desafíos tecnológicos actuales y las oportunidades de la Industria 4.0."
+  ],
+  "resultados_aprendizaje_estudiantes": "",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios JOVENES 4.0.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

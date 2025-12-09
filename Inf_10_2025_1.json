@@ -1,0 +1,39 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo Cardenas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CURSO TALLER ROBÓTICA ANA MARIA VELEZ",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos Comunitarios en Instituciones Educativas, Cursos, Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "30",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Primer Taller de Robótica dirigido a estudiantes de la Institución Educativa Ana María Vélez. Los participantes interactuaron con un robot móvil del semillero SIRATEC, explorando conceptos básicos de robótica y programación en bloques mediante actividades prácticas y colaborativas. El taller despertó interés por la ciencia y tecnología en niños de comunidades vulnerables.",
+  "objetivo_general": "Fomentar el aprendizaje de robótica y programación mediante un enfoque práctico, colaborativo e inclusivo para desarrollar habilidades tecnológicas, pensamiento crítico y creatividad.",
+  "objetivos_especificos": [
+    "Desarrollar competencias tecnológicas en robótica y programación mediante talleres interactivos.",
+    "Promover pensamiento lógico y resolución de problemas mediante proyectos de robótica.",
+    "Fomentar creatividad y trabajo en equipo mediante diseño, construcción y programación de robots.",
+    "Incentivar participación de comunidades vulnerables garantizando acceso sin barreras.",
+    "Impulsar uso de plataformas tecnológicas accesibles como Arduino, Scratch, Python, etc.",
+    "Medir impacto del programa mediante indicadores de aprendizaje, participación y desarrollo de proyectos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Participación total de 30 niños; comprensión de conceptos básicos de robótica y programación; trabajo colaborativo exitoso; acceso gratuito brindado a niños en situación de vulnerabilidad.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología activa basada en preguntas orientadoras, interacción con prototipo robótico, trabajo en equipos con retos programados y aplicación directa de los conceptos explicados.",
+  "rubricas_evaluacion": "Evaluación por pares (docentes y estudiantes); rúbrica sumativa con criterios cualitativos y cuantitativos como comprensión de conceptos, aplicación práctica, participación, reflexión crítica y creatividad.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o códigos QR si hubo asistencia virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (2).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

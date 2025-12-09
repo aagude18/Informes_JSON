@@ -1,0 +1,41 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "EDWIN JOSE CAÑATE GONZALEZ",
+  "programa": "TEI - TET - TCPI",
+  "facultad": "FACI",
+  "nombre_actividad": "Semana de Internacionalización con la Universidad Tecnológica de Panamá",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "UNIVERSIDAD TECNOLÓGICA DE PANAMÁ",
+  "numero_participantes": {
+    "estudiantes": "10",
+    "docentes": "",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "Durante la Semana de Internacionalización, se contó con la participación especial de cinco profesores de la Universidad Tecnológica de Panamá, quienes compartieron conocimientos y experiencias a través de conferencias académicas de alto impacto. Las ponencias abordaron temáticas como la logística global vinculada al Canal de Panamá y los procesos de inteligencia artificial integrados al enfoque STEAM. La actividad promovió el intercambio académico y cultural, fortaleciendo la proyección internacional de la comunidad universitaria.",
+  "objetivo_general": "Fortalecer el intercambio académico, científico y cultural mediante la participación de expertos internacionales en temáticas estratégicas como la logística global y la inteligencia artificial desde el enfoque STEAM.",
+  "objetivos_especificos": [
+    "Promover el intercambio de conocimientos entre docentes invitados y la comunidad académica mediante conferencias y espacios de diálogo.",
+    "Analizar el impacto del Canal de Panamá en la logística internacional y su influencia en la conectividad y el comercio mundial.",
+    "Fomentar la comprensión y aplicación de la inteligencia artificial integrada al enfoque STEAM como motor de innovación tecnológica y educativa."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Identificación del papel estratégico del Canal de Panamá en el comercio internacional y la conectividad global.",
+    "Reconocimiento del impacto de la inteligencia artificial integrada al enfoque STEAM en la innovación tecnológica y educativa.",
+    "Fortalecimiento del pensamiento crítico, comunicación intercultural y análisis interdisciplinario.",
+    "Apreciación del valor de la internacionalización como herramienta para ampliar la proyección profesional y académica."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación participativa y reflexiva mediante chequeos estructurados, diarios reflexivos, participación en debates, foros académicos y productos finales como presentaciones, mapas conceptuales o posters académicos. Esta metodología busca medir la apropiación de conocimientos y el desarrollo de competencias críticas, comunicativas e interdisciplinarias.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Internacionalizacion Panama.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

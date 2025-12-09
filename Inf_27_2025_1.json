@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "JHON MENDOZA",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER EXCEL – IE PLAYA DE ACAPULCO",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 23 de mayo se desarrolló en UNITECNAR una Clase Espejo Internacional articulada con actividades de extensión y proyección social, enfocada en un Taller de Excel dirigido a la Institución Educativa Playa de Acapulco. La sesión, impartida por el egresado Jhon Mendoza, tuvo como finalidad fortalecer las competencias digitales de los participantes mediante actividades prácticas en herramientas ofimáticas. La actividad permitió integrar la academia con la comunidad educativa externa, promoviendo el aprendizaje práctico y el impacto comunitario.",
+  "objetivo_general": "Fortalecer las competencias digitales en el uso de Excel mediante un taller práctico que promueva la proyección social y el vínculo académico con la comunidad educativa externa.",
+  "objetivos_especificos": [
+    "Reconocer funciones básicas y avanzadas de Excel aplicables al ámbito académico y laboral.",
+    "Desarrollar ejercicios prácticos que fortalezcan habilidades en la gestión de datos.",
+    "Motivar el uso de Excel como herramienta de apoyo en el desempeño académico."
+  ],
+  "resultados_aprendizaje_estudiantes": "Manejan con mayor seguridad las funciones principales de Excel; aplican herramientas básicas y avanzadas en ejercicios prácticos; reconocen la utilidad de Excel como recurso para análisis y organización de información.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa de la participación en ejercicios prácticos, correcta aplicación de funciones en Excel y desempeño general durante el taller.",
+  "rubricas_evaluacion": "Comprensión de conceptos trabajados, identificación de aplicaciones prácticas y participación activa. Se evidencia mediante respuestas a preguntas orientadoras, ejemplos mencionados y disposición a intervenir.",
+  "evidencias": "Fotos, listado de asistencia y registros de la sesión.",
+  "archivo_fuente": "Formato Informe Actividades Taller Excel - IE PLAYA DE ACAPULCO V5.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

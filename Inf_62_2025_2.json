@@ -1,0 +1,37 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESÚS BLANCO FONSECA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Taller – Fundamentos Básicos de Power BI",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Ing. Julián Ríos Blanco – Chief Data Officer, Red Pública de Salud de Barranquilla (MIRED IPS)",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En las instalaciones de UNITECNAR se desarrolló el Taller 'Fundamentos Básicos de Power BI', orientado al fortalecimiento de competencias en análisis y visualización de datos mediante herramientas de inteligencia de negocios. La actividad fue liderada por el docente Zamyr de Jesús Blanco Fonseca y contó con la participación del Ing. Julián Ríos Blanco, Chief Data Officer de la red pública de salud MIRED Barranquilla IPS. Durante la jornada, los estudiantes aprendieron la instalación, configuración y uso de Power BI Desktop, explorando funciones clave para crear reportes dinámicos y paneles interactivos. La actividad resaltó la importancia del análisis de datos en la toma de decisiones estratégicas en distintos sectores organizacionales.",
+  "objetivo_general": "Fortalecer las competencias tecnológicas y analíticas de los estudiantes mediante la comprensión y aplicación de los fundamentos básicos de Power BI, promoviendo el uso de herramientas de inteligencia de negocios para la visualización, análisis y gestión eficiente de datos.",
+  "objetivos_especificos": [
+    "Introducir a los estudiantes en los conceptos fundamentales de inteligencia de negocios (BI) y la importancia del análisis de datos en la toma de decisiones.",
+    "Guiar el proceso de instalación, configuración y uso básico de Power BI para la creación de paneles interactivos y reportes visuales.",
+    "Desarrollar habilidades prácticas en la importación, transformación y modelado de datos provenientes de diferentes fuentes.",
+    "Fomentar el pensamiento analítico y la interpretación de información visual aplicando Power BI en contextos académicos y empresariales reales."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante aplica herramientas de inteligencia de negocios mediante Power BI para la recolección, transformación, análisis y visualización de datos, demostrando comprensión de los fundamentos del software y su utilidad en la toma de decisiones basadas en información.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación práctica y participativa basada en observación directa, elaboración de un dashboard o reporte interactivo, autoevaluación y coevaluación, y evaluación técnica del producto final considerando precisión, creatividad y pertinencia de los indicadores.",
+  "rubricas_evaluacion": "La rúbrica evalúa el dominio técnico de Power BI, la capacidad para conectar y analizar datos, la coherencia y funcionalidad del panel visual, la claridad en la presentación de información, creatividad en el diseño, participación y trabajo colaborativo.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios -  Taller – Fundamentos Básicos de Power BI (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

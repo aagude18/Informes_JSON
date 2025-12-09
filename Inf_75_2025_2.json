@@ -1,0 +1,45 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS",
+  "programa": "ÁREA DE SISTEMAS Y AFINES",
+  "facultad": "FACI",
+  "nombre_actividad": "HACKATON DE PROGRAMACIÓN MOVILIDAD CARTAGENA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "ALCALDÍA DE CARTAGENA",
+  "numero_participantes": {
+    "estudiantes": "3",
+    "docentes": "1",
+    "externos": "6",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La Alcaldía Mayor de Cartagena, en alianza con UNITECNAR, desarrolló la Hackatón de Movilidad Cartagena 2025, un evento que reunió a jóvenes con creatividad y espíritu innovador para proponer soluciones tecnológicas orientadas a mejorar la movilidad urbana en la ciudad. Durante la jornada, los participantes trabajaron en equipos multidisciplinarios para diseñar prototipos que respondieran a problemáticas como congestión vial, transporte público, accesibilidad e inclusión.",
+  "objetivo_general": "Promover la generación de soluciones tecnológicas innovadoras para optimizar la movilidad urbana en Cartagena, aportando al descongestionamiento, la sostenibilidad y la eficiencia del sistema de transporte.",
+  "objetivos_especificos": [
+    "Fomentar la participación de jóvenes talentos en equipos multidisciplinarios para idear y prototipar soluciones de movilidad urbana.",
+    "Identificar problemáticas clave de movilidad y orientar propuestas que respondan a los principales retos de la ciudad.",
+    "Brindar mentorías especializadas y recursos técnicos para acompañar el diseño y desarrollo de prototipos funcionales.",
+    "Desarrollar proyectos con potencial de escalabilidad y continuidad, articulados con programas institucionales de la Alcaldía.",
+    "Contribuir al fortalecimiento del ecosistema de innovación en movilidad mediante la interacción entre actores públicos, privados y educativos."
+  ],
+  "descripcion_actividad_detallada": "",
+  "resultados_aprendizaje_estudiantes": [
+    "Identificación clara de un problema de movilidad local y sus causas.",
+    "Aplicación de metodologías de diseño colaborativo y prototipado rápido.",
+    "Uso de tecnologías emergentes como IA, análisis de datos o plataformas digitales para soluciones de movilidad.",
+    "Comunicación efectiva del prototipo mediante pitch y demostración.",
+    "Argumentación del impacto, viabilidad y escalabilidad de la propuesta."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante mentorías con retroalimentación continua; evaluación sumativa mediante presentación final de prototipos ante jurado; autoevaluación y coevaluación mediante cuestionarios reflexivos; seguimiento post-evento para medir impacto y continuidad de soluciones.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "HACKATON DE PROGRAMACIÖN MOVILIDAD CARTAGENA.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

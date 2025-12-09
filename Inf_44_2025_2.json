@@ -1,0 +1,38 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "KIMBERLY BARIOS",
+  "programa": "INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "De la idea a la ejecución: Project para Dummies",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Virtual",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "17",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "3",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "“De la idea a la ejecución: Project para Dummies” es una guía práctica orientada a mostrar paso a paso cómo transformar una idea en un proyecto real, utilizando conceptos simples accesibles para cualquier persona, incluso sin experiencia previa. Durante la actividad se abordaron fundamentos de creatividad, planificación, herramientas básicas de gestión y estrategias para ejecutar proyectos de manera efectiva.",
+  "objetivo_general": "Brindar una guía clara y sencilla que facilite la transformación de una idea en un proyecto real y ejecutable.",
+  "objetivos_especificos": [
+    "Identificar los pasos iniciales para estructurar y organizar una idea de manera clara.",
+    "Aplicar técnicas simples de planeación para definir metas, recursos y tiempos de un proyecto.",
+    "Reconocer herramientas básicas de ejecución y seguimiento que faciliten el desarrollo de la propuesta.",
+    "Desarrollar habilidades prácticas para transformar conceptos en resultados concretos.",
+    "Evaluar el impacto y la viabilidad del proyecto, garantizando su sostenibilidad en el tiempo."
+  ],
+  "resultados_aprendizaje_estudiantes": "Ejemplifica su rol como profesional partiendo de los conceptos aprendidos.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación diagnóstica mediante encuestas sobre conocimientos previos; evaluación formativa basada en talleres y ejercicios prácticos; evaluación sumativa con la presentación de un proyecto sencillo que aplique los pasos aprendidos; evaluación reflexiva mediante análisis individual del aprendizaje obtenido.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 -  PROJECT PARA DUMMIES.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

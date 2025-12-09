@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA",
+  "programa": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Investigación en Ética y Gestión Académica",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Lilia Moreno Pájaro - ACIEM",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "4",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consistió en un ejercicio de indagación académica sobre los principios éticos que orientan la gestión educativa y las decisiones dentro del ámbito académico. Los estudiantes exploraron cómo la ética influye en procesos institucionales como administración, evaluación, transparencia, responsabilidad docente, manejo de información y relación con la comunidad académica. La investigación incluyó identificación de problemáticas reales, análisis de casos y propuestas de actuación responsables acordes con los valores institucionales de UNITECNAR.",
+  "objetivo_general": "Desarrollar una investigación académica que permita analizar la importancia de los principios éticos en la gestión educativa dentro de las instalaciones de UNITECNAR, promoviendo la reflexión crítica, la responsabilidad institucional y la toma de decisiones fundamentadas en valores éticos.",
+  "objetivos_especificos": [
+    "Identificar los principales principios éticos que orientan la gestión académica en instituciones de educación superior, con énfasis en el contexto institucional de UNITECNAR."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante analiza e interpreta los principios éticos que orientan la gestión académica en UNITECNAR mediante una investigación estructurada que le permite identificar problemáticas reales, evaluar su impacto en los procesos educativos y proponer acciones éticas de mejora, demostrando pensamiento crítico, responsabilidad y coherencia con los valores institucionales.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa con seguimiento continuo; evaluación reflexiva mediante escrito o discusión breve; revisión de evidencias académicas como informe final, matriz de análisis, fuentes consultadas y propuesta ética.",
+  "rubricas_evaluacion": "La rúbrica valora la claridad conceptual, profundidad del análisis reflexivo, coherencia y pertinencia de propuestas éticas, calidad del proceso investigativo y comunicación efectiva del informe o producto final.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios -  Investigación en Ética y Gestión Académica.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,48 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "TPC, TS, IS",
+  "facultad": "FACI",
+  "nombre_actividad": "REPARALAB 2025",
+  "tipo_actividad": "Proyecto de Extensión (FT-PS-009)",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión, Servicios de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "23 (ejecutores) / 75 beneficiados",
+    "docentes": "",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "REPARALAB 2025 es una iniciativa comunitaria de proyección social liderada por la Facultad de Ciencias de la Ingeniería de Unitecnar. El proyecto integra a estudiantes del programa de Sistemas en jornadas prácticas de mantenimiento preventivo y correctivo de equipos de cómputo en instituciones educativas. El 21 de mayo, 23 estudiantes intervinieron 40 computadores en la Institución Educativa John F. Kennedy, logrando recuperar 27 equipos y beneficiando a 75 estudiantes de grado 11.",
+  "objetivo_general": "Fortalecer competencias técnicas y prácticas mediante actividades de mantenimiento preventivo y correctivo en equipos de cómputo, promoviendo la proyección social y el compromiso con el desarrollo comunitario.",
+  "objetivos_especificos": [
+    "Aplicar conocimientos técnicos en diagnóstico, mantenimiento preventivo y correctivo de equipos de cómputo.",
+    "Fomentar cultura de servicio y responsabilidad social mediante intervención en comunidades educativas.",
+    "Desarrollar trabajo en equipo, comunicación efectiva y solución de problemas técnicos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Reconocieron y exploraron hardware y software; realizaron mantenimiento preventivo y correctivo; elaboraron informe de gestión; fortalecieron competencias técnicas; desarrollaron valores de responsabilidad, compromiso social y trabajo colaborativo.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación basada en el cumplimiento de actividades del cronograma, logro de metas de intervención (40 equipos intervenidos, 27 recuperados), impacto en población beneficiada, y ejecución de habilidades técnicas en contextos reales.",
+  "rubricas_evaluacion": "Indicadores asociados a creatividad en solución de problemas, capacidad técnica, trabajo colaborativo y compromiso social. Evaluación de cumplimiento de metas: equipos diagnosticados, reparados y beneficiarios alcanzados.",
+  "evidencias": "Listados de asistencia, evidencias fotográficas, registro de intervención de equipos.",
+  "cronograma": {
+    "concertacion_propuesta": "Abril",
+    "socializar_reparalab": "Abril",
+    "inicio_proyecto": "Abril-Mayo",
+    "presentacion_resultados": "Mayo"
+  },
+  "poblacion_beneficiada": "Estudiantes de bajos recursos de colegios públicos de la ciudad.",
+  "financiacion": {
+    "recursos_propios": "0",
+    "cofinanciacion": "",
+    "total_recursos": "0"
+  },
+  "archivo_fuente": "INFORME - REPARALAB IE JHON F KENEDDY.docx",
+  "fecha_procesamiento": "2025-12-05"
+}

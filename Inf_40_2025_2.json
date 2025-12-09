@@ -1,0 +1,36 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "INGENIERÍA DE SISTEMAS, TECNOLOGÍA EN SISTEMAS",
+  "facultad": "CIENCIAS DE LA INGENIERÍA",
+  "nombre_actividad": "VISITA EMPRESARIAL CON ESTUDIANTES DE PASANTÍA DE LA UNIVERSIDAD TECNOLÓGICA DE XICOTEPEC DE JUÁREZ (UTXJ)",
+  "tipo_actividad": "Ruta Académica",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "LSV-TECH COLOMBIA",
+  "numero_participantes": {
+    "estudiantes": "2",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "La visita programada por los estudiantes internacionales de la Universidad Tecnológica de Xicotepec de Juárez (UTXJ), actualmente en pasantía en UNITECNAR, a la empresa LSV-Tech, permitió profundizar su formación profesional en un entorno real del sector tecnológico colombiano. La actividad, acompañada por el director de programas Alexander Agudelo y el docente Alexander Castellón, facilitó la comprensión de procesos de transformación digital, automatización, desarrollo de software y gestión organizacional. La empresa LSV-Tech, reconocida por su enfoque en innovación, industria 4.0 y metodologías ágiles, brindó un espacio ideal para observar la aplicación práctica de conocimientos de sistemas y comercio internacional.",
+  "objetivo_general": "Fortalecer la formación profesional de los estudiantes pasantes mediante la observación y análisis de los procesos operativos, tecnológicos y comerciales de la empresa LSV-Tech en un entorno empresarial colombiano.",
+  "objetivos_especificos": [
+    "Analizar los procesos de transformación digital y automatización implementados en LSV-Tech para comprender su aplicación práctica en entornos empresariales.",
+    "Relacionar los conocimientos adquiridos en las áreas de Sistemas y Comercio Internacional/Naviera con experiencias reales de innovación tecnológica y gestión organizacional.",
+    "Fomentar una visión internacional mediante la interacción con un entorno empresarial colombiano, promoviendo el desarrollo de competencias profesionales e intercambio académico."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes fortalecen su comprensión de los entornos reales del sector tecnológico y comercial, identificando procesos de diseño, desarrollo, implementación y soporte de soluciones de software. Reconocen tecnologías empleadas, metodologías ágiles como Scrum, y procesos logísticos y comerciales propios de una empresa tecnológica con proyección regional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación participativa del desempeño de los estudiantes durante la visita, complementada con evidencia documental como registros fotográficos y listas de asistencia.",
+  "rubricas_evaluacion": "Criterios: (1) Participación e interés; (2) Relación teoría–práctica; (3) Actitud profesional y ética; (4) Reflexión crítica posterior. Escala: Excelente (4), Satisfactorio (3), Básico (2), Insuficiente (1). La valoración cualitativa final oscila entre 4.0–3.6 (Excelente) y 1.5 o menos (Insuficiente).",
+  "evidencias": "Registros fotográficos, lista de asistencia y demás documentos de soporte.",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios V5(2) (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

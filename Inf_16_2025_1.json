@@ -1,0 +1,36 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "KIMBERLY BARRIOS BUENO",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "SOCIALIZACIÓN REGLAMENTACIÓN INSTITUCIONAL",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento 'Legado UNITECNAR: Socialización Reglamentación Institucional' se realizó para fortalecer el conocimiento y la apropiación de las normas que regulan la convivencia y el funcionamiento institucional. La actividad, dirigida por la egresada Kimberly Barrios Bueno, permitió aclarar dudas sobre la reglamentación vigente, promover la cultura institucional y resaltar la importancia del cumplimiento normativo como base para la calidad educativa y la formación integral de los estudiantes.",
+  "objetivo_general": "Promover el conocimiento, la apropiación y el cumplimiento de la reglamentación institucional entre los participantes, fortaleciendo la cultura académica de UNITECNAR.",
+  "objetivos_especificos": [
+    "Socializar los principales aspectos de la reglamentación institucional vigente.",
+    "Favorecer la comprensión de los lineamientos normativos en la comunidad académica.",
+    "Resolver inquietudes sobre la aplicación de la reglamentación en diferentes contextos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Reconocen la importancia de la reglamentación institucional, identifican sus aspectos principales y participan activamente resolviendo dudas e inquietudes.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación de la participación, intervenciones y comprensión durante la socialización de la reglamentación institucional.",
+  "rubricas_evaluacion": "Comprensión de conceptos, identificación de aplicaciones prácticas y participación activa evidenciada mediante respuestas a preguntas, ejemplos cotidianos y disposición a intervenir.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y códigos QR si hubo asistencia virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios Socialización Reglamentación Institucional .docx",
+  "fecha_procesamiento": "2025-12-05"
+}

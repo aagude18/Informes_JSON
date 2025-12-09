@@ -1,0 +1,40 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "ALEX CASTELLON - JHON MENDOZA",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER DE WORD – FUNDACIÓN HERNÁN ECHEVERRÍA",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 9 de abril se desarrolló en UNITECNAR, en articulación con la Fundación Hernán Echeverría, el Taller de Word en el marco de las actividades de extensión y proyección social. La jornada estuvo a cargo de los egresados Alex Castellón y Jhon Mendoza, quienes orientaron a los participantes en el uso de herramientas fundamentales de Microsoft Word, con énfasis en creación, edición y diseño de documentos. La actividad fortaleció competencias digitales de la comunidad beneficiaria y reafirmó el compromiso institucional con la proyección social.",
+  "objetivo_general": "Fortalecer las competencias en el manejo de Microsoft Word mediante un taller práctico orientado a la creación y edición de documentos, contribuyendo a la formación digital de la comunidad.",
+  "objetivos_especificos": [
+    "Reconocer las funciones básicas de Microsoft Word.",
+    "Aplicar herramientas de formato y diseño en la elaboración de documentos.",
+    "Desarrollar ejercicios prácticos que fortalezcan la autonomía en el uso del programa."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Crear y editar documentos en Word aplicando herramientas básicas y de formato.",
+    "Utilizar correctamente estilos, tablas y elementos gráficos.",
+    "Desarrollar autonomía en la elaboración de documentos digitales."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa por parte de los facilitadores y revisión de los ejercicios prácticos realizados por los participantes durante el taller.",
+  "rubricas_evaluacion": "Comprende tres criterios: comprensión de conceptos, identificación de aplicaciones prácticas y participación activa. Se evidencian mediante respuestas a preguntas orientadoras, análisis de ejemplos y disposición a intervenir.",
+  "evidencias": "Fotos, listados de asistencia, ejercicios desarrollados.",
+  "archivo_fuente": "OK Formato Informe de Taller de Word  FUNDACIÓN HERNAN ECHEVERRIA V5.doc.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

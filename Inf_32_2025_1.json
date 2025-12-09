@@ -1,0 +1,37 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLON",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT: La IA aplicada a la programación",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "TIC MIRED IPS",
+  "numero_participantes": {
+    "estudiantes": "79",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT), organizado por UNITECNAR, se desarrolló la conferencia 'La IA aplicada a la programación'. La jornada contó con 79 participantes entre estudiantes y egresados. El conferencista, en representación de TIC MIRED IPS, participó de manera virtual y expuso los avances recientes en el uso de la inteligencia artificial para automatizar procesos de codificación, optimizar aplicaciones y fortalecer el desarrollo de software.",
+  "objetivo_general": "Analizar la aplicación de la inteligencia artificial en la programación y su impacto en el desarrollo de soluciones tecnológicas innovadoras.",
+  "objetivos_especificos": [
+    "Explicar cómo la IA contribuye a la optimización de procesos de codificación.",
+    "Identificar herramientas y entornos de programación basados en inteligencia artificial.",
+    "Reflexionar sobre los beneficios y limitaciones de la IA en la construcción de software.",
+    "Vincular el aprendizaje académico con las tendencias actuales en ingeniería de software."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes identifican cómo la IA puede aplicarse a la generación de código, la detección de errores y la mejora de la productividad en el desarrollo de software.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación mediante la interacción en la sesión virtual, incluyendo preguntas y comentarios que evidenciaron comprensión y capacidad de relacionar los contenidos con situaciones reales del desarrollo de software.",
+  "rubricas_evaluacion": "Se evaluaron atención, pertinencia de intervenciones, claridad en la comprensión de los conceptos y nivel de interés demostrado. La evidencia se obtuvo a través de la participación activa de los asistentes.",
+  "evidencias": "Fotos, listado de asistencia y registros de la sesión virtual.",
+  "archivo_fuente": "Formato Informe ECINT La IA aplicada a la programación .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

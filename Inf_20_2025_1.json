@@ -1,0 +1,36 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO – ANÁLISIS DE CIRCUITOS RLC A TRAVÉS DE MÉTODOS DE FRECUENCIA",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "INTERCONTINENTAL PERÚ",
+  "numero_participantes": {
+    "estudiantes": "40",
+    "docentes": "2",
+    "externos": "16",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Clase Espejo titulada 'Análisis de Circuitos RLC a través de Métodos de Frecuencia', realizada como parte de estrategias de fortalecimiento académico e internacionalización curricular. La sesión profundizó en el análisis de sistemas eléctricos RLC en el dominio de frecuencia, abordando respuesta en frecuencia y diagramas de Bode. La actividad fomentó el aprendizaje activo mediante ejercicios prácticos, análisis de casos, discusión académica y simulación computacional.",
+  "objetivo_general": "Fortalecer las competencias de los estudiantes en el análisis de circuitos eléctricos RLC mediante la aplicación de métodos de frecuencia, permitiendo interpretar el comportamiento dinámico de sistemas eléctricos.",
+  "objetivos_especificos": [
+    "Explicar los principios fundamentales del análisis de circuitos RLC en el dominio de frecuencia.",
+    "Aplicar herramientas gráficas como los diagramas de Bode para representar la respuesta de circuitos RLC.",
+    "Desarrollar ejercicios prácticos que permitan identificar características de resonancia y atenuación en sistemas eléctricos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Comprenden y aplican ecuaciones diferenciales y métodos de análisis en frecuencia en la resolución de problemas matemáticos y de ingeniería relacionados con circuitos RLC.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Combinación de participación activa, resolución de problemas y aplicación práctica de conceptos. Incluyó interpretación de gráficos de frecuencia, ejercicios de simulación y trabajo en grupos para el análisis de circuitos RLC.",
+  "rubricas_evaluacion": "Participación activa; precisión en ejercicios de análisis de frecuencia; correcta interpretación de diagramas de Bode; capacidad de justificar resultados; trabajo colaborativo.",
+  "evidencias": "Listado de asistencia, capturas de la sesión, ejercicios y reportes de análisis.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (6) (3).docx",
+  "fecha_procesamiento": "2025-12-06"
+}

@@ -1,0 +1,34 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "LUZ KARIME AHUMADA",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CONGRESO STEM+",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento 'Legado UNITECNAR: Congreso STEM+' se desarrolló como un espacio académico orientado a promover la integración de la ciencia, tecnología, ingeniería, matemáticas y otras áreas del conocimiento. Se presentaron experiencias, reflexiones y estrategias innovadoras para fortalecer competencias STEM+ en estudiantes y docentes, resaltando su importancia en la formación integral y el desarrollo de habilidades del siglo XXI.",
+  "objetivo_general": "Promover la apropiación de la educación STEM+ como estrategia pedagógica innovadora para el fortalecimiento de competencias científicas, tecnológicas y transversales en la comunidad académica.",
+  "objetivos_especificos": [
+    "Socializar experiencias y buenas prácticas relacionadas con la educación STEM+."
+  ],
+  "resultados_aprendizaje_estudiantes": "Motivar hacia la implementación de metodologías activas e innovadoras en procesos de enseñanza-aprendizaje; fomentar el intercambio académico y profesional sobre educación STEM+.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Los participantes reconocieron la relevancia de la educación STEM+; identificaron estrategias y metodologías innovadoras aplicables a sus contextos; demostraron interés por explorar enfoques interdisciplinarios; fortalecieron el sentido de pertenencia institucional mediante participación activa.",
+  "rubricas_evaluacion": "Rúbrica simplificada basada en: comprensión de conceptos trabajados, identificación de aplicaciones prácticas y participación activa. La verificación se realizó mediante respuestas a preguntas orientadoras, ejemplos mencionados por los asistentes y disposición a intervenir.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "4. Formato Informe de actividades de funcionarios CONGRESO STEM+ .docx",
+  "fecha_procesamiento": "2025-12-05"
+}

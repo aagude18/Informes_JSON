@@ -1,0 +1,51 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS",
+  "programa": "IE, IS, II",
+  "facultad": "FACI",
+  "nombre_actividad": "Feria Robótica INNOVA 4.0",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Otros",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Institución Educativa Cuarta Poza de Manga",
+  "numero_participantes": {
+    "estudiantes": "100",
+    "docentes": "2",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 1 de octubre de 2025 se realizó en la Institución Educativa La Cuarta Poza de Manga la Feria Tecnológica INNOVA 4.0, un espacio académico orientado a promover la innovación, el pensamiento científico y la ingeniería aplicada. La actividad contó con la participación del Semillero de Investigación SIRATEC de UNITECNAR, cuyos estudiantes presentaron proyectos prácticos basados en tecnologías emergentes, fomentando el interés por la ciencia, la robótica y la investigación en los estudiantes de grados 10° y 11°.",
+  "objetivo_general": "Fomentar el interés por la ciencia, la innovación tecnológica y la investigación aplicada en los estudiantes de educación media, a través de la participación en la Feria Tecnológica y la socialización de proyectos desarrollados por el Semillero de Investigación SIRATEC.",
+  "objetivos_especificos": [
+    "Socializar los proyectos de innovación y desarrollo tecnológico del Semillero de Investigación SIRATEC como experiencias inspiradoras para estudiantes de grados 10° y 11°.",
+    "Promover en los estudiantes el acercamiento a la investigación, la creatividad y la ingeniería aplicada como herramientas de transformación social.",
+    "Generar un espacio académico de interacción y formación que incentive la orientación vocacional en áreas STEM.",
+    "Fortalecer los procesos de proyección social y extensión mediante la vinculación activa con instituciones educativas de la región."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Reconocer las últimas innovaciones y tendencias en ingeniería y tecnología en Sun Energy.",
+    "Describir los conceptos y técnicas presentadas durante las conferencias y talleres.",
+    "Aplicar habilidades técnicas adquiridas en talleres y actividades prácticas en proyectos académicos.",
+    "Distinguir entre diferentes enfoques y soluciones para desafíos actuales en ingeniería y tecnología.",
+    "Diseñar proyectos innovadores usando conocimientos y experiencias obtenidas.",
+    "Evaluar la eficacia de las soluciones propuestas durante el evento."
+  ],
+  "resultados_aprendizaje_docentes": [
+    "Identificar las últimas innovaciones y tendencias en Energía Solar.",
+    "Explicar conceptos y técnicas avanzadas trabajadas en el encuentro y su aplicación en el aula.",
+    "Implementar nuevas estrategias y herramientas tecnológicas en sus prácticas docentes.",
+    "Comparar metodologías educativas y tecnológicas para mejorar la enseñanza.",
+    "Desarrollar nuevos proyectos educativos basados en los conocimientos adquiridos.",
+    "Valorar la eficacia de innovaciones educativas aplicadas en su práctica docente."
+  ],
+  "metodologia_evaluacion_ra": "Metodología mixta que incluye cuestionarios pre y post evento, evaluación de proyectos, talleres prácticos, observación directa y análisis de participación activa en conferencias, talleres y discusiones.",
+  "rubricas_evaluacion": "Evaluación por pares (docentes y estudiantes) y evaluación sumativa basada en comprensión de conceptos, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Evidencias fotográficas (no adjuntas en el archivo).",
+  "archivo_fuente": "Informe - Participación Feria INNOVA 4_0 (1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO – TÉCNICAS DE EXACTITUD Y DE BERNOULLI",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "INTERCONTINENTAL PERÚ",
+  "numero_participantes": {
+    "estudiantes": "40",
+    "docentes": "2",
+    "externos": "16",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del fortalecimiento académico y la colaboración interinstitucional, se llevó a cabo la Clase Espejo 'Técnicas de Exactitud y de Bernoulli', orientada al estudio y aplicación de métodos para la resolución de ecuaciones diferenciales. La sesión se desarrolló en modalidad híbrida con participación de estudiantes y docentes de UNITECNAR y la Universidad Continental (Perú). Se exploraron aplicaciones prácticas de estas técnicas en contextos matemáticos y de ingeniería, promoviendo análisis crítico y discusión académica.",
+  "objetivo_general": "Comprender y aplicar ecuaciones diferenciales mediante técnicas de exactitud y de Bernoulli, fortaleciendo competencias matemáticas y capacidad de resolución de problemas.",
+  "objetivos_especificos": [
+    "Explicar fundamentos teóricos de las técnicas de exactitud y de Bernoulli y su importancia en el análisis de ecuaciones diferenciales.",
+    "Aplicar estas técnicas en la resolución de problemas matemáticos y de ingeniería mediante ejercicios prácticos.",
+    "Fomentar participación activa e intercambio académico entre instituciones mediante discusión crítica y colaborativa."
+  ],
+  "resultados_aprendizaje_estudiantes": "Comprenden y aplican técnicas de exactitud y de Bernoulli en la resolución de problemas matemáticos e ingenieriles.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología basada en resolución guiada de problemas, análisis teórico-práctico y participación activa. La evaluación se basó en la correcta aplicación de las técnicas estudiadas y en la argumentación de los procedimientos utilizados.",
+  "rubricas_evaluacion": "Se evaluó precisión en cálculos matemáticos, claridad en procedimientos, justificación de resultados, contribuciones en discusiones y relación entre conceptos teóricos y aplicaciones prácticas.",
+  "evidencias": "Ejercicios resueltos, esquemas conceptuales, encuestas y registros fotográficos de la sesión.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (5).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

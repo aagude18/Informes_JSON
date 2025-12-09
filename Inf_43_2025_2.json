@@ -1,0 +1,36 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS",
+  "programa": "TODOS",
+  "facultad": "FACI",
+  "nombre_actividad": "Inducciones Estudiantes de Primer Semestre",
+  "tipo_actividad": "Capacitación",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "14",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Se dio inicio a las clases de los nuevos estudiantes mediante el proceso de inducción a la vida académica y universitaria. Se presentó la estructura organizacional de la Facultad de Ciencias de la Ingeniería, los procesos internos, el calendario académico, los eventos institucionales y las actividades de internacionalización. Asimismo, los estudiantes recibieron inducción en Bienestar Institucional, Biblioteca Ruta del Saber y Proyección Social, facilitando su integración y apropiación de los servicios institucionales.",
+  "objetivo_general": "Preparar al estudiante para que su transición a la vida universitaria sea más clara, amena y productiva, brindándole información clave sobre la institución, sus deberes, derechos y servicios.",
+  "objetivos_especificos": [
+    "Dar a conocer a los estudiantes las áreas y centros académicos que fortalecen su experiencia universitaria.",
+    "Explicar los beneficios, deberes y derechos institucionales.",
+    "Presentar los procesos y servicios esenciales para su vida académica."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes se familiarizaron con la estructura organizacional de la facultad, los servicios institucionales y los procesos académicos, permitiéndoles iniciar su vida universitaria con claridad, sentido de pertenencia y disposición para aprovechar las oportunidades institucionales.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Encuesta de satisfacción, trivias rápidas para verificar comprensión, observación de la participación y retroalimentación final para resolver dudas.",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "OK FT-CRNI-003 Formato Informe de actividades de funcionarios Inducciones Estudiantes de Primer Semestre.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

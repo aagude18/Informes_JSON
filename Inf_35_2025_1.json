@@ -1,0 +1,42 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "KIMBERLY BARRIOS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT: Producción del servicio con enfoque en gestión de la calidad",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "CÁMARA DE COMERCIO",
+  "numero_participantes": {
+    "estudiantes": "15",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La ponencia 'Producción del Servicio con Enfoque en Gestión de la Calidad' se desarrolló en el marco del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT), organizado por la Facultad de Ciencias de Ingeniería de UNITECNAR. La conferencia abordó la importancia de la gestión de la calidad para mejorar los procesos de prestación de servicios, destacando metodologías, estándares internacionales y prácticas que impulsan la eficiencia, la mejora continua y la satisfacción del usuario.",
+  "objetivo_general": "Analizar la importancia de la gestión de la calidad en la producción de servicios, resaltando su aporte a la eficiencia, la satisfacción del cliente y la competitividad empresarial.",
+  "objetivos_especificos": [
+    "Explicar los principios básicos de la gestión de la calidad aplicados al sector de servicios.",
+    "Identificar metodologías y herramientas que favorecen la estandarización y mejora de procesos.",
+    "Relacionar la teoría con experiencias reales de implementación de sistemas de calidad en organizaciones.",
+    "Promover la reflexión sobre el impacto de la calidad en el desarrollo profesional y empresarial."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Comprenden cómo la gestión de la calidad influye en la producción y prestación del servicio.",
+    "Reconocen la utilidad de modelos y estándares internacionales aplicados a la calidad.",
+    "Relacionan los conceptos con ejemplos prácticos del entorno empresarial.",
+    "Valoran la importancia de la mejora continua para fortalecer la competitividad."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "La evaluación se realizó mediante una encuesta de retroalimentación en la que los estudiantes calificaron su nivel de comprensión, la relación teoría–práctica y el aporte del contenido a su formación profesional.",
+  "rubricas_evaluacion": "Las rúbricas se estructuraron en cuatro criterios: comprensión de los principios de calidad, aplicación práctica en casos reales, participación durante la actividad y análisis crítico sobre la importancia de la mejora continua. La evidencia provino de la encuesta aplicada al final de la conferencia.",
+  "evidencias": "Listado de asistencia, fotografías del evento y copia de la encuesta aplicada.",
+  "archivo_fuente": "OK Formato Informe ECINT  - Producción del servicio con enfoque en gestión de la calidad V5 .docx",
+  "fecha_procesamiento": "2025-12-07"
+}

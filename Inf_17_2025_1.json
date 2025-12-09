@@ -1,0 +1,38 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo Cardenas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "STEAM EN LA EDUCACIÓN",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE",
+  "numero_participantes": {
+    "estudiantes": "50",
+    "docentes": "6",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En el marco del ECINT (Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías) se presentó la conferencia 'STEAM en la Educación', a cargo del conferencista Moisés Juan Jiménez Mercado, profesional con amplia experiencia en alta gerencia, proyectos de ingeniería eléctrica, telecomunicaciones, obras civiles, mantenimiento industrial y docencia universitaria. La conferencia presentó una visión integral del enfoque educativo STEAM y datos estadísticos relevantes para la ciudad de Cartagena. El evento se realizó en la sala de Audiovisuales con participación activa de docentes y estudiantes.",
+  "objetivo_general": "Promover la implementación de la metodología STEAM en entornos educativos para fortalecer el aprendizaje significativo, el desarrollo de habilidades del siglo XXI y la integración de ciencia, tecnología, ingeniería, artes y matemáticas.",
+  "objetivos_especificos": [
+    "Fomentar el pensamiento crítico, la creatividad y la resolución de problemas mediante experiencias de aprendizaje prácticas e integradas.",
+    "Capacitar a los asistentes como facilitadores del aprendizaje STEAM, promoviendo el uso pedagógico de las TIC y la ética digital.",
+    "Impulsar la colaboración y el trabajo en equipo mediante actividades interactivas que integran diversas disciplinas STEAM.",
+    "Fortalecer la formación en competencias digitales y científicas para afrontar desafíos contemporáneos.",
+    "Promover una educación inclusiva, equitativa y de calidad alineada con tendencias globales de innovación educativa."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes comprenden principios éticos, retos actuales de la ingeniería, sostenibilidad y aplican pensamiento crítico en el análisis de la temática STEAM. Desarrollan habilidades para integrar enfoques interdisciplinarios en su desempeño profesional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluaciones participativas mediante foros de discusión, debates grupales y ejercicios de autoevaluación. La metodología se centró en análisis de casos, reflexión crítica y aplicación práctica de los conceptos vistos en la conferencia.",
+  "rubricas_evaluacion": "Rúbrica sumativa con criterios de comprensión conceptual, aplicación práctica, reflexión crítica, participación activa y creatividad. Incluye evaluación por pares entre docentes y estudiantes.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y códigos QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (7).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

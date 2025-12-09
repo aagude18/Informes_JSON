@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESUS BLANCO FONSECA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "TORNEO DE ROBOTICA – TECNOLOGICO DE COMFENALCO",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Fundación Universitaria Tecnológico Comfenalco",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "4",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en analizar la participación del equipo de robótica SIRATEC de UNITECNAR en el Torneo de Robótica organizado por el Tecnológico de Comfenalco, destacando los procesos de preparación, diseño, programación y competencia que realizan los estudiantes. El propósito es comprender cómo estos espacios fortalecen habilidades técnicas, pensamiento lógico, trabajo en equipo y capacidad de innovación, permitiendo valorar el impacto de la robótica educativa en el desarrollo de competencias STEAM.",
+  "objetivo_general": "Analizar la participación del equipo SIRATEC de UNITECNAR en el Torneo de Robótica del Tecnológico de Comfenalco para comprender el desarrollo de habilidades técnicas y estratégicas aplicadas en la competencia.",
+  "objetivos_especificos": [
+    "Identificar las estrategias de diseño, programación y trabajo colaborativo implementadas por el equipo SIRATEC durante su participación en el torneo, evaluando cómo estas contribuyen al desempeño y aprendizaje de los estudiantes."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante analiza la experiencia del equipo SIRATEC de UNITECNAR en el Torneo de Robótica de Comfenalco, reconociendo las competencias técnicas, creativas y colaborativas desarrolladas y valorando el impacto de la robótica educativa en la formación académica y profesional.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa mediante observación y acompañamiento durante la competencia; evaluación reflexiva basada en el análisis crítico del desempeño del equipo SIRATEC; y evidencias académicas como informe o presentación donde se describen las estrategias observadas, el análisis de resultados y la reflexión del estudiante.",
+  "rubricas_evaluacion": "La rúbrica evaluará claridad en la descripción de la participación del equipo SIRATEC, precisión en el análisis técnico y estratégico, profundidad de la reflexión sobre competencias desarrolladas, coherencia de conclusiones, uso adecuado de la información observada y calidad del informe o presentación final.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - TORNEO DE ROBOTICA – TECNOLOGICO DE COMFENALCO.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

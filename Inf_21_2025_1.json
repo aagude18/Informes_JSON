@@ -1,0 +1,36 @@
+{
+  "mes": "06",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "TEI",
+  "facultad": "FACI",
+  "nombre_actividad": "CARIBE POTENCIAL ENERGÉTICO",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión, Otros",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "RAP CARIBE",
+  "numero_participantes": {
+    "estudiantes": "5",
+    "docentes": "1",
+    "externos": "30",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Los estudiantes de la Facultad de Ciencias de la Ingeniería participaron en el foro interinstitucional 'Focalizando Bolívar: Construyendo un Futuro Energético desde la Región'. Este espacio académico reunió representantes de la academia, sector empresarial, entidades gubernamentales y sociedad civil, con el fin de reflexionar sobre los desafíos y oportunidades del ecosistema energético del Caribe colombiano. La actividad se enfocó en temas de transición energética, sostenibilidad, innovación tecnológica y políticas públicas, fortaleciendo la comprensión de los estudiantes sobre el contexto energético regional.",
+  "objetivo_general": "Promover la participación activa de los estudiantes en espacios de diálogo y reflexión intersectorial que fortalezcan su pensamiento crítico, compromiso con el desarrollo sostenible y comprensión del contexto energético regional.",
+  "objetivos_especificos": [
+    "Establecer vínculos con actores clave del sector energético del Caribe colombiano.",
+    "Fomentar la articulación entre la academia y los sectores productivos.",
+    "Promover la apropiación social del conocimiento en torno a los retos energéticos del territorio."
+  ],
+  "resultados_aprendizaje_estudiantes": "Fortalecen pensamiento crítico, analizan desafíos energéticos regionales y comprenden su papel como futuros ingenieros en la transformación social y el desarrollo sostenible.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Observación directa, participación activa y entrega de un informe reflexivo posterior al evento. Los estudiantes identificaron temas clave, analizaron problemáticas energéticas, propusieron soluciones y reflexionaron sobre el rol de la ingeniería en la transformación social.",
+  "rubricas_evaluacion": "Se evaluaron cuatro criterios: análisis crítico del contenido, relación con la formación profesional, propuestas de solución y reflexión personal, además de la calidad de redacción y presentación. Cada criterio fue valorado en una escala desde 'insuficiente' hasta 'excelente'.",
+  "evidencias": "Fotos del evento, listados de asistencia, informes escritos de los estudiantes y registros del foro.",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios V5(3).docx",
+  "fecha_procesamiento": "2025-12-06"
+}

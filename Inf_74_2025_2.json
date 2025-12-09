@@ -1,0 +1,43 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER AGUDELO CARDENAS - ALEXANDER CASTELLON ARENAS - LUZ KARIME AHUMADA",
+  "programa": "IS, TS, TPC",
+  "facultad": "FACI",
+  "nombre_actividad": "INTERVENCIÓN FUNDACIÓN JÓVENES CREATIVOS",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Otros",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Fundación Jóvenes Creativos",
+  "numero_participantes": {
+    "estudiantes": "13",
+    "docentes": "2",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El 30 de octubre de 2025 se llevó a cabo en el salón de audiovisuales de UNITECNAR una intervención dirigida a los integrantes de la Fundación Jóvenes Creativos. Durante la actividad se presentó a los participantes la oferta académica de la facultad, los programas asociados a proyección social, investigación y actividades institucionales, generando un acercamiento significativo al entorno universitario.",
+  "objetivo_general": "Acercar a los participantes del Programa Jóvenes Creativos 2025 al entorno académico y formativo de UNITECNAR, fomentando su interés por la educación superior y brindando información sobre la oferta académica, los espacios de aprendizaje y los servicios institucionales.",
+  "objetivos_especificos": [
+    "Promover el conocimiento de la oferta académica de UNITECNAR, presentando los programas de formación disponibles y sus áreas de aplicación profesional.",
+    "Fomentar el interés de los jóvenes por la educación superior, especialmente en los campos de la ciencia, la tecnología y la innovación.",
+    "Facilitar el acercamiento al entorno universitario mediante recorridos guiados por espacios académicos, laboratorios y áreas de práctica.",
+    "Dar a conocer los servicios institucionales que UNITECNAR ofrece para el bienestar, desarrollo y acompañamiento estudiantil.",
+    "Estimular la vocación profesional de los participantes mediante experiencias vivenciales y orientación académica.",
+    "Fortalecer la proyección social de UNITECNAR consolidando vínculos con programas educativos de formación temprana e inclusión académica."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Los participantes reconocieron la estructura académica y formativa de UNITECNAR, comprendiendo las oportunidades que ofrece la educación superior.",
+    "Demostraron interés y motivación por continuar su formación profesional identificando programas de estudio afines a sus intereses.",
+    "Valoraron la importancia de la educación como medio de desarrollo personal y social."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluar de forma espontánea el nivel de atención e interés de los estudiantes.",
+  "rubricas_evaluacion": "Se utilizaron preguntas aleatorias como herramienta de verificación del aprendizaje y participación activa durante la visita pedagógica.",
+  "evidencias": "",
+  "archivo_fuente": "Informe - INTERVENCIÓN FUNDACIÓN ROFE - JOVENES CREATIVOS.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

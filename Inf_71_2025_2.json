@@ -1,0 +1,41 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLÓN ARENAS",
+  "programa": "IS, TS",
+  "facultad": "FACI",
+  "nombre_actividad": "Conferencia: Ética en Ingeniería (Jornada Nocturna)",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "CONSEJO NACIONAL PROFESIONAL DE INGENIERÍA - COPNIA",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "1",
+    "externos": "1",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El pasado miércoles 22 de octubre a las 7:30 p.m. se llevó a cabo la conferencia 'Ética en Ingeniería', organizada por la Facultad de Ingeniería y liderada por el Consejo Profesional Nacional de Ingeniería (COPNIA). Durante la jornada, el Dr. Yamill Ripoll Fortich expuso casos reales sobre el impacto de las decisiones técnicas y administrativas de los ingenieros en la sociedad, resaltando la importancia de la responsabilidad, la honestidad y el compromiso social. La conferencia fomentó la reflexión sobre el rol del ingeniero como profesional íntegro, destacando la relevancia de la transparencia y el cumplimiento normativo en su ejercicio.",
+  "objetivo_general": "Promover en los estudiantes de la Facultad de Ciencias de la Ingeniería la comprensión y apropiación de los principios éticos que rigen el ejercicio profesional mediante la conferencia 'Ética en Ingeniería', fortaleciendo su compromiso con la responsabilidad social, la transparencia y la integridad.",
+  "objetivos_especificos": [
+    "Reconocer la importancia de la ética profesional como elemento esencial del ejercicio responsable de la ingeniería.",
+    "Identificar las funciones del COPNIA en la vigilancia, regulación y promoción del comportamiento ético de los ingenieros en Colombia.",
+    "Reflexionar sobre las implicaciones sociales, legales y morales de las decisiones técnicas en los proyectos de ingeniería."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "Comprende la relevancia de la ética profesional en la toma de decisiones dentro del ejercicio de la ingeniería.",
+    "Identifica el rol y las funciones del COPNIA como entidad encargada de velar por el cumplimiento de las normas éticas y profesionales.",
+    "Analiza casos reales que evidencian las consecuencias de las acciones éticas y no éticas en el desempeño profesional.",
+    "Aplica principios éticos y valores institucionales en la proyección de su perfil como futuro ingeniero comprometido con la sociedad."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología mixta que combina cuestionarios pre y post evento, evaluación de proyectos derivados de la conferencia, talleres prácticos de análisis de casos, observación directa de la participación y evaluación reflexiva mediante autoevaluación final.",
+  "rubricas_evaluacion": "Evaluación por pares entre docentes y estudiantes; evaluación sumativa que combina criterios cualitativos y cuantitativos como comprensión conceptual, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "",
+  "archivo_fuente": "Informe-Conferencia COPNIA-NOCTURNA.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,34 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ALEXANDER CASTELLON",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Ética de Ingeniería",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "COPNIA - Ing. Yamil Ripoll Fortich",
+  "numero_participantes": {
+    "estudiantes": "25",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consiste en el análisis de los principios fundamentales de la Ética de Ingeniería dentro del marco de formación del Consejo Profesional Nacional de Ingeniería – COPNIA. El ingeniero Yamil Ripoll Fortich presentó los deberes, responsabilidades y lineamientos éticos que deben orientar la práctica profesional. Los estudiantes reflexionaron sobre dilemas éticos reales o hipotéticos, evaluando la importancia de actuar con integridad, responsabilidad y compromiso social en el ejercicio de la ingeniería.",
+  "objetivo_general": "Comprender la importancia de la ética en la ingeniería mediante el estudio de principios, deberes profesionales y dilemas éticos presentados por el COPNIA, fortalecidos con la intervención del ingeniero Yamil Ripoll Fortich.",
+  "objetivos_especificos": [
+    "Analizar un caso real o hipotético de ejercicio profesional donde se evidencie un dilema ético, aplicando los principios expuestos por el COPNIA y las orientaciones dadas por Yamil Ripoll Fortich para proponer soluciones éticas fundamentadas."
+  ],
+  "resultados_aprendizaje_estudiantes": "El estudiante interpreta y aplica los principios éticos establecidos por el COPNIA, analiza un dilema ético propio de la ingeniería y propone una postura responsable fundamentada en los lineamientos presentados por Yamil Ripoll Fortich.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación formativa acompañando el análisis y comprensión de los contenidos presentados por el COPNIA; evaluación reflexiva sobre la capacidad del estudiante para analizar críticamente dilemas éticos; revisión de evidencias académicas mediante informe o reflexión final.",
+  "rubricas_evaluacion": "La rúbrica evaluará claridad al explicar el dilema ético, correcta aplicación de los principios del COPNIA, inclusión de los aportes de Yamil Ripoll Fortich, solidez argumentativa, pertinencia de fuentes y calidad general del informe.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios - Ética de Ingeniería.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

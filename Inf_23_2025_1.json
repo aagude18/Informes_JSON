@@ -1,0 +1,36 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CONFERENCIA: TÚ COMO AGENTE DE CAMBIO",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "48",
+    "docentes": "2",
+    "externos": "",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "En el marco del fortalecimiento académico y la formación integral, se realizó la conferencia 'Tú como Agente de Cambio', organizada por la Facultad de Ciencias de la Ingeniería (FACI) de Unitecnar. La actividad invitó a los participantes a reflexionar sobre el poder transformador de la ciencia y la tecnología en contextos sociales y comunitarios. La conferencia fue conducida por la profesora Malka Cueto de la Universidad Simón Bolívar, quien guió una discusión sobre pensamiento crítico, innovación y responsabilidad social como pilares para la construcción de un entorno más equitativo y sostenible.",
+  "objetivo_general": "Fomentar la reflexión crítica sobre el rol de la ciencia, la tecnología y la innovación como herramientas de transformación social en el contexto actual.",
+  "objetivos_especificos": [
+    "Promover el pensamiento crítico como eje fundamental para la identificación de problemáticas sociales y su abordaje mediante soluciones innovadoras.",
+    "Sensibilizar a los estudiantes sobre la responsabilidad social que implica el ejercicio profesional en áreas de ciencia y tecnología.",
+    "Motivar a los participantes a asumir un rol activo como agentes de cambio en sus comunidades mediante el uso de conocimientos y habilidades técnicas."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes reflexionan críticamente sobre el papel de la ciencia, la tecnología y la innovación en la transformación social, identificando formas en que pueden actuar como agentes de cambio en sus comunidades.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología basada en observación directa de la participación, análisis de intervenciones durante la conferencia y elaboración de una reflexión escrita donde los estudiantes identifican acciones concretas para actuar como agentes de cambio.",
+  "rubricas_evaluacion": "Nivel de intervención en discusiones; profundidad del análisis crítico; identificación de la relación entre ciencia, tecnología y transformación social; claridad y coherencia de la reflexión escrita.",
+  "evidencias": "Listado de asistencia, fotografías del evento, reflexiones escritas y registros de participación.",
+  "archivo_fuente": "3. CONFERENCIA Formato Informe de actividades de funcionarios V5.docx",
+  "fecha_procesamiento": "2025-12-06"
+}

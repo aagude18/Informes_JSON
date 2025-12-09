@@ -1,0 +1,36 @@
+{
+  "mes": "03",
+  "año": "2025",
+  "responsable_actividad": "Sergio Rojas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "CLASE ESPEJO - UCONTINENTAL & UNITECNAR - ECUACIONES DIFERENCIALES Y TRANSFORMADAS DE LAPLACE APLICADAS A CIRCUITOS RLC",
+  "tipo_actividad": "Clase Espejo",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "Universidad Continental (Perú)",
+  "numero_participantes": {
+    "estudiantes": "21",
+    "docentes": "2",
+    "externos": "16",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Clase Espejo desarrollada entre UNITECNAR y la Universidad Continental (Perú), enfocada en la aplicación de ecuaciones diferenciales y transformadas de Laplace en el análisis de circuitos RLC. La sesión integró teoría matemática con análisis ingenieril, promoviendo la resolución de problemas y el aprendizaje activo.",
+  "objetivo_general": "Comprender la aplicación de ecuaciones diferenciales y transformadas de Laplace en el análisis de circuitos RLC, fortaleciendo competencias matemáticas e ingenieriles.",
+  "objetivos_especificos": [
+    "Explicar los fundamentos teóricos de ecuaciones diferenciales y transformadas de Laplace.",
+    "Aplicar transformadas de Laplace en la resolución de ecuaciones diferenciales asociadas a circuitos RLC.",
+    "Promover el aprendizaje activo mediante ejercicios prácticos y participación colaborativa."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes identifican un sistema dinámico, generan modelos matemáticos y abstraen características fundamentales de su comportamiento en el dominio temporal.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación basada en resolución guiada de ejercicios, observación de participación activa y retroalimentación docente durante el análisis de circuitos RLC utilizando ecuaciones diferenciales y transformadas de Laplace.",
+  "rubricas_evaluacion": "Precisión en cálculos matemáticos, claridad en procedimientos, correcta interpretación de métodos matemáticos aplicados a sistemas RLC, participación activa y capacidad de argumentar resultados.",
+  "evidencias": "Listado de asistencia, capturas de participación híbrida y material de ejercicios resueltos.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (3) (1).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

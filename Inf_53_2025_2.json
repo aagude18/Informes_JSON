@@ -1,0 +1,37 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS",
+  "programa": "COMUNITARIO",
+  "facultad": "FACI",
+  "nombre_actividad": "CAPACITACIÓN MANEJO DE INFORMÁTICA",
+  "tipo_actividad": "Capacitación",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "0",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El día viernes 05 de septiembre se llevó a cabo una capacitación en manejo de ofimática dirigida a 10 participantes del área de Talento Humano de la Institución Educativa Gimnasio Lugano. La jornada se desarrolló en la sede institucional ubicada en el Barrio La Troncal, con el propósito de fortalecer competencias tecnológicas y optimizar las labores administrativas, especialmente en el uso de tablas de Excel y su articulación con otras herramientas.",
+  "objetivo_general": "Fortalecer las habilidades en el manejo de herramientas ofimáticas del personal del área de Talento Humano de la Institución Educativa Gimnasio Lugano, para mejorar la eficiencia en sus procesos administrativos.",
+  "objetivos_especificos": [
+    "Capacitar a los participantes en el uso básico y avanzado de programas ofimáticos como Word, Excel y PowerPoint.",
+    "Promover el manejo eficiente de herramientas digitales para la elaboración y organización de documentos administrativos.",
+    "Fomentar buenas prácticas en el uso de software ofimático que faciliten la gestión y archivo de información.",
+    "Incrementar la autonomía tecnológica del personal en la realización de tareas diarias relacionadas con su área."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los participantes serán capaces de utilizar eficazmente herramientas ofimáticas como Word y Excel para crear, editar y organizar documentos administrativos, mejorando la productividad y calidad del trabajo en el área de Talento Humano.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Se realizará una evaluación práctica en la que los participantes ejecutarán tareas básicas en Word, Excel y PowerPoint. Se ofrecerá retroalimentación inmediata para consolidar el aprendizaje.",
+  "rubricas_evaluacion": "Dominio de Word: crea y formatea documentos correctamente (Excelente), con errores menores (Aceptable), o con errores frecuentes (Necesita mejora). Dominio de Excel: utiliza fórmulas básicas y organiza datos (Excelente), con errores leves (Aceptable), o con dificultades (Necesita mejora). Autonomía: independiente (Excelente), con ayuda ocasional (Aceptable), o con ayuda constante (Necesita mejora).",
+  "evidencias": "",
+  "archivo_fuente": "Capacitacion manejo de informatica.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

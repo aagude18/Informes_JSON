@@ -1,0 +1,35 @@
+{
+  "mes": "09",
+  "año": "2025",
+  "responsable_actividad": "ZAMYR DE JESÚS BLANCO FONSECA",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Charla - Taller: Implementando IA con DeepSeek: de la Instalación Local a tus Proyectos",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Universidad César Vallejo – Lima, Perú",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "10",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "En UNITECNAR se desarrolló la charla–taller 'Implementando IA con DeepSeek: de la instalación local a tus proyectos', orientada a fortalecer competencias en inteligencia artificial aplicada al desarrollo de software. La actividad fue liderada por el docente Zamyr de Jesús Blanco Fonseca y contó con la participación internacional del Ing. Jorge Luis Córdova López, invitado desde la Universidad César Vallejo (Lima, Perú). Los estudiantes exploraron la instalación, configuración e integración de DeepSeek en entornos de programación, aplicando ejercicios prácticos y reflexionando sobre el impacto de la IA en la industria tecnológica moderna.",
+  "objetivo_general": "Fortalecer las competencias de los estudiantes en el uso e implementación de herramientas de inteligencia artificial mediante un taller práctico con la plataforma DeepSeek, orientado a su aplicación en proyectos académicos y profesionales.",
+  "objetivos_especificos": [
+    "Brindar a los estudiantes de Programación I y Programación II conocimientos y experiencias prácticas en la instalación, configuración e integración de la inteligencia artificial en entornos de programación.",
+    "Promover la capacidad de innovación tecnológica y adaptación a tendencias actuales mediante el uso de herramientas basadas en IA."
+  ],
+  "resultados_aprendizaje_estudiantes": "Al finalizar la charla–taller, los estudiantes lograron instalar, configurar e implementar DeepSeek en un entorno local. Comprendieron su aplicación en proyectos de programación y desarrollaron habilidades para integrar IA en soluciones reales, fortaleciendo su capacidad de innovación tecnológica.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Evaluación práctica (instalación y ejercicios), evaluación formativa (participación y aportes), evaluación reflexiva (autoevaluación sobre aplicación futura) y evidencias académicas (entregas digitales y sistematización de experiencias).",
+  "rubricas_evaluacion": "Criterios: instalación y configuración de la IA; aplicación práctica en ejercicios; participación y compromiso; reflexión sobre el impacto de la IA en la programación.",
+  "evidencias": "",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios -  Implementando IA con DeepSeek  de la Instalación Local a tus Proyectos (2).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

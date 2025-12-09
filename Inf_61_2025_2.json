@@ -1,0 +1,36 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "YOSSELY ARIAS",
+  "programa": "INGENIERÍA INDUSTRIAL",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER – CLASE INNOVADORA EN INSTITUCIÓN EDUCATIVA TÉCNICA DE PASACABALLOS",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "Sí",
+  "area_extension": "Servicio de Extensión",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "INSTITUCIÓN EDUCATIVA TÉCNICA DE PASACABALLOS",
+  "numero_participantes": {
+    "estudiantes": "0",
+    "docentes": "60",
+    "externos": "1",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad consistió en la visita a la Institución Educativa Técnica de Pasacaballos, donde se desarrolló un taller de innovación dirigido a 60 docentes. El propósito fue promover la incorporación de metodologías creativas y estrategias innovadoras en el aula, fortaleciendo así las competencias pedagógicas del cuerpo docente y contribuyendo al mejoramiento de los procesos de enseñanza-aprendizaje.",
+  "objetivo_general": "Fortalecer las competencias pedagógicas de los docentes de la Institución Educativa Técnica de Pasacaballos mediante la realización de un taller de innovación orientado a la incorporación de metodologías creativas y estrategias innovadoras en el aula.",
+  "objetivos_especificos": [
+    "Sensibilizar a los docentes sobre la importancia de aplicar enfoques innovadores en los procesos de enseñanza-aprendizaje.",
+    "Brindar herramientas prácticas que permitan diseñar e implementar metodologías creativas adaptadas al contexto educativo.",
+    "Fomentar la reflexión y el intercambio de experiencias entre los docentes para consolidar una cultura institucional orientada a la innovación educativa."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los docentes participantes reconocieron la importancia de integrar la innovación en sus prácticas pedagógicas y adquirieron herramientas metodológicas que les permiten diseñar clases más creativas y dinámicas. Se generaron espacios de reflexión e intercambio de experiencias que favorecieron el trabajo colaborativo y el fortalecimiento de sus competencias profesionales, consolidando un compromiso colectivo hacia la implementación de estrategias innovadoras en el aula.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "N/A",
+  "rubricas_evaluacion": "N/A",
+  "evidencias": "",
+  "archivo_fuente": "Informe de Taller - Clases Innovadoras en IETP.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,36 @@
+{
+  "mes": "02",
+  "año": "2025",
+  "responsable_actividad": "Alexander Agudelo Cardenas",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "FINAL NACIONAL DE LA FIRST LEGO LEAGUE",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Evento Cultural",
+  "fuente_actividad": "Red",
+  "con_quien_realizo_actividad": "IEEE / UNIMINUTO",
+  "numero_participantes": {
+    "estudiantes": "6",
+    "docentes": "3",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El Cartagena Fest STEM+ 2025 fue sede de la Final Nacional de FIRST LEGO League Colombia. El evento, organizado por UNIMINUTO y la Alcaldía Mayor de Cartagena, reunió a 52 equipos y más de 500 participantes de todo el país. La competencia, centrada en la temática SUBMERGED 2024-2025 sobre sostenibilidad y exploración marina, contó con la participación activa de docentes de UNITECNAR como evaluadores y estudiantes como equipo de apoyo logístico.",
+  "objetivo_general": "Promover el interés por STEAM en niños, niñas y jóvenes mediante la Final Nacional de FIRST LEGO League y actividades educativas que fomenten la innovación, el trabajo en equipo y el pensamiento crítico.",
+  "objetivos_especificos": [
+    "Fomentar habilidades STEM y de resolución de problemas en niños y jóvenes mediante participación activa en la competencia FIRST LEGO League.",
+    "Reconocer e incentivar talento juvenil en ciencia, tecnología e innovación mediante desafíos temáticos.",
+    "Vincular instituciones educativas, docentes y estudiantes universitarios en actividades de formación y voluntariado, promoviendo trabajo colaborativo y apropiación social del conocimiento."
+  ],
+  "resultados_aprendizaje_estudiantes": "Desarrollaron habilidades STEM mediante desafíos centrados en sostenibilidad marina; fortalecieron competencias como liderazgo, comunicación, trabajo en equipo, creatividad e innovación; comprendieron la importancia del trabajo colaborativo e interdisciplinario al interactuar con otros actores del ecosistema STEM.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Encuestas de percepción y entrevistas al finalizar el evento; rúbricas de observación directa aplicadas por jueces y facilitadores sobre roles, toma de decisiones y resolución de problemas; autoevaluación grupal sobre desempeño colaborativo y habilidades blandas desarrolladas.",
+  "rubricas_evaluacion": "Evaluación por pares entre docentes y estudiantes; rúbrica sumativa con criterios de comprensión conceptual, aplicación práctica, reflexión crítica, participación activa y creatividad.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (1).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

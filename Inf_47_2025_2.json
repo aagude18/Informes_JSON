@@ -1,0 +1,37 @@
+{
+  "mes": "07",
+  "año": "2025",
+  "responsable_actividad": "",
+  "programa": "TET-TEI-TI",
+  "facultad": "FACI",
+  "nombre_actividad": "INGE SKILLS: Energía Solar: Clave para la Transformación Energética Sostenible",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Virtual",
+  "tipo_movilidad": "Virtual",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "32",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "El evento INGE SKILLS se desarrolló en modalidad virtual como un espacio académico de formación y reflexión sobre el papel de la energía solar en la transición hacia un modelo energético sostenible. La jornada permitió la participación de estudiantes, docentes y profesionales interesados en comprender el impacto de las energías renovables y su relación con la sostenibilidad y la eficiencia energética. La virtualidad facilitó la interacción con expertos y el acceso a contenidos actualizados, fortaleciendo la apropiación del conocimiento y la innovación en el ámbito energético.",
+  "objetivo_general": "Analizar de manera virtual el potencial de la energía solar como estrategia clave en la transformación energética sostenible, promoviendo la apropiación de conocimientos y habilidades técnicas en los participantes.",
+  "objetivos_especificos": [
+    "Presentar los fundamentos técnicos de la energía solar y sus principales aplicaciones en distintos sectores productivos.",
+    "Reconocer el papel de la energía fotovoltaica en la mitigación del cambio climático y la reducción de la dependencia de combustibles fósiles.",
+    "Fortalecer competencias técnicas en el diseño e implementación de sistemas solares mediante un espacio virtual de aprendizaje colaborativo.",
+    "Promover la innovación y el emprendimiento digital en proyectos relacionados con energía solar y sostenibilidad."
+  ],
+  "resultados_aprendizaje_estudiantes": "",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "",
+  "rubricas_evaluacion": "",
+  "evidencias": "",
+  "archivo_fuente": "Formato Informe energia solar.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

@@ -1,0 +1,36 @@
+{
+  "mes": "10",
+  "año": "2025",
+  "responsable_actividad": "Harold Mosquera Zayas",
+  "programa": "INGENIERÍA DE SISTEMAS",
+  "facultad": "FACI",
+  "nombre_actividad": "Desarrollo de agentes de inteligencia artificial para los procesos de QA para una fábrica de software y para la organización de Epicrisis en clínicas y hospitales",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Internacional - Entrante",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Harold Mosquera Zayas",
+  "numero_participantes": {
+    "estudiantes": "20",
+    "docentes": "1",
+    "externos": "10",
+    "administrativos": "",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "La actividad abordó dos aplicaciones clave de la inteligencia artificial orientadas a sectores de alto impacto. En primer lugar, se presentaron agentes para automatizar procesos de aseguramiento de calidad (QA) en fábricas de software, capaces de generar casos de prueba, detectar errores y mejorar la eficiencia del ciclo de desarrollo. En segundo lugar, se expuso el diseño de agentes para organizar epicrisis en entornos clínicos, enfocados en la extracción, clasificación y síntesis de datos médicos con el fin de optimizar la precisión, consistencia y velocidad en la generación de informes clínicos.",
+  "objetivo_general": "Desarrollar agentes de inteligencia artificial capaces de automatizar y optimizar los procesos de aseguramiento de calidad en una fábrica de software y la organización de epicrisis en entornos clínicos, mejorando la eficiencia, precisión y consistencia de las operaciones tanto tecnológicas como médicas.",
+  "objetivos_especificos": [
+    "Aumentar la velocidad de diseño de casos de prueba.",
+    "Garantizar cobertura inteligente con detección y diseño de casos de prueba funcionales, de error y de borde.",
+    "Estandarizar el formato y la calidad de la documentación directamente desde la fuente de requisitos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Integración directa y segura a la API de Confluence; creación y optimización del prompt experto para generación de casos de prueba funcionales y de borde; entrega de casos de prueba estructurados en formato Markdown/JSON listos para herramientas de gestión de tareas como Jira o Xray.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Estudio de caso aplicado; presentación de proyecto de IA basado en resolución de problemas.",
+  "rubricas_evaluacion": "El estudiante identifica espacios para aplicar inteligencia artificial en sectores de alto valor y analiza necesidades reales para proponer soluciones que optimicen procesos, mejoren la toma de decisiones y contribuyan al desarrollo sostenible.",
+  "evidencias": "",
+  "archivo_fuente": "Desarrollo de agentes de inteligencia artificial para los procesos de QA para una fábrica de software y para la organización de Epicrisis en clínicas y hospitales.docx",
+  "fecha_procesamiento": "2025-12-07"
+}

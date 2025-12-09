@@ -1,0 +1,36 @@
+{
+  "mes": "05",
+  "año": "2025",
+  "responsable_actividad": "SERGIO ROJAS",
+  "programa": "TEI",
+  "facultad": "FACI",
+  "nombre_actividad": "ECINT 2025 – Visita a AUTECO",
+  "tipo_actividad": "Conferencias",
+  "modalidad_actividad": "Híbrido",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "",
+  "fuente_actividad": "Alianza",
+  "con_quien_realizo_actividad": "AUTECO",
+  "numero_participantes": {
+    "estudiantes": "18",
+    "docentes": "1",
+    "externos": "0",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Durante el 16 de mayo de 2025 se celebró una nueva edición del Encuentro de Ciencias de la Ingeniería y Nuevas Tecnologías (ECINT), organizado por la Facultad de Ciencias de la Ingeniería de UNITECNAR. Además de las conferencias especializadas, el evento incluyó una visita técnica a la empresa AUTECO Cartagena, donde los estudiantes pudieron recorrer las instalaciones, observar la maquinaria en funcionamiento y conocer los procesos de producción. La actividad fortaleció el vínculo entre academia e industria, permitiendo a los estudiantes articular los conocimientos adquiridos en el aula con experiencias reales del sector productivo.",
+  "objetivo_general": "Fortalecer la formación académica y profesional de los estudiantes mediante la participación en conferencias especializadas y visitas técnicas, fomentando el vínculo entre la academia y el sector industrial.",
+  "objetivos_especificos": [
+    "Divulgar avances científicos y tecnológicos en las áreas de sistemas, electricidad, electrónica e ingeniería industrial mediante ponencias temáticas.",
+    "Promover la interacción entre estudiantes, docentes y expertos del sector productivo para enriquecer el proceso formativo.",
+    "Facilitar espacios de aprendizaje experiencial a través de visitas técnicas que permitan observar la aplicación real de los conocimientos adquiridos."
+  ],
+  "resultados_aprendizaje_estudiantes": "Los estudiantes fortalecen su formación académica y profesional mediante la participación en conferencias y visitas técnicas, articulando los conocimientos del aula con experiencias prácticas en entornos reales del sector industrial.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Metodología mixta basada en observación directa, elaboración de productos académicos y recopilación de evidencias de participación. Los estudiantes presentaron informes reflexivos o resúmenes estructurados, evaluados según comprensión, capacidad de síntesis, relación con su campo de estudio y propuestas de mejora. Las visitas técnicas se evaluaron mediante listas de asistencia y registros fotográficos.",
+  "rubricas_evaluacion": "Asistencia y participación activa en conferencias; calidad de productos académicos (claridad, profundidad, aplicación profesional); capacidad de relacionar conocimientos teóricos con observaciones en campo; registro de observaciones relevantes durante la visita técnica. La evaluación se complementó con retroalimentación cualitativa mediante encuestas de percepción.",
+  "evidencias": "Listados de asistencia, registros fotográficos, informes reflexivos y observaciones de la visita técnica.",
+  "archivo_fuente": "FT-CRNI-003 Formato Informe de actividades de funcionarios Visita AUTECO(1).docx",
+  "fecha_procesamiento": "2025-12-07"
+}

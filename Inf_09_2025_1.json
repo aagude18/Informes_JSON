@@ -1,0 +1,36 @@
+{
+  "mes": "04",
+  "año": "2025",
+  "responsable_actividad": "JHON JAIRO MENDOZA AVILEZ",
+  "programa": "FACI",
+  "facultad": "FACI",
+  "nombre_actividad": "TALLER - CONCEPTOS BÁSICOS DE PROBABILIDAD Y SU APLICACIÓN EN SITUACIONES REALES",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "Nacional - Entrante",
+  "aplica_extension": "Sí",
+  "area_extension": "Proyectos de Extensión",
+  "fuente_actividad": "Convenio",
+  "con_quien_realizo_actividad": "Huber de Jesús Bueno Ospino",
+  "numero_participantes": {
+    "estudiantes": "38",
+    "docentes": "2",
+    "externos": "1",
+    "administrativos": "",
+    "egresados": ""
+  },
+  "descripcion_actividad": "El taller práctico 'Conceptos Básicos de la Probabilidad y su Aplicación en Situaciones Reales' se desarrolló en el salón de audiovisuales de UNITECNAR. Dirigido a estudiantes de ingeniería industrial y de sistemas, tuvo como objetivo enseñar los fundamentos de la probabilidad, comprender el azar, mostrar aplicaciones reales en ingeniería y proporcionar herramientas para la toma de decisiones bajo incertidumbre.",
+  "objetivo_general": "Capacitar a los estudiantes de ingeniería industrial y de sistemas en la comprensión y aplicación de los conceptos básicos de la probabilidad en situaciones reales de ingeniería.",
+  "objetivos_especificos": [
+    "Comprender los fundamentos teóricos de la probabilidad: espacio muestral, eventos, axiomas y teoremas básicos.",
+    "Analizar y resolver problemas prácticos de ingeniería mediante modelos probabilísticos.",
+    "Desarrollar habilidades para la toma de decisiones evaluando incertidumbre y riesgo."
+  ],
+  "resultados_aprendizaje_estudiantes": "Capaces de aplicar los principios de probabilidad para calcular eventos específicos y analizar diferentes escenarios en contextos de ingeniería.",
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Aplicación de conceptos aprendidos para calcular probabilidades de eventos específicos presentados en casos prácticos.",
+  "rubricas_evaluacion": "Ejercicio aplicado con probabilidades asignadas a 5 caballos; preguntas orientadas a cálculo de eventos complementarios, unión, negación e independencia. Se evalúa comprensión, aplicación práctica y razonamiento lógico.",
+  "evidencias": "Se deben agregar fotos, listados de asistencia y/o código QR si hubo participación virtual.",
+  "archivo_fuente": "Formato Informe de actividades de funcionarios V5 (6).docx",
+  "fecha_procesamiento": "2025-12-05"
+}

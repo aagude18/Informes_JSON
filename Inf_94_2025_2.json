@@ -1,0 +1,41 @@
+{
+  "mes": "11",
+  "año": "2025",
+  "responsable_actividad": "DANIEL ENRIQUE DELGADO PÉREZ",
+  "programa": "",
+  "facultad": "FACI",
+  "nombre_actividad": "Capacitación técnica Innovación & Desarrollo de negocios digitales",
+  "tipo_actividad": "Taller/Seminario",
+  "modalidad_actividad": "Presencial",
+  "tipo_movilidad": "",
+  "aplica_extension": "",
+  "area_extension": "Cursos",
+  "fuente_actividad": "",
+  "con_quien_realizo_actividad": "",
+  "numero_participantes": {
+    "estudiantes": "15",
+    "docentes": "1",
+    "externos": "",
+    "administrativos": "0",
+    "egresados": "0"
+  },
+  "descripcion_actividad": "Se ejecutó la capacitación técnica el día viernes 7 de noviembre, en coordinación con el evento de Expotecnología en jornada diurna 10:00 p.m. – 10:45 p.m., en la temática Innovación & Desarrollo de negocios digitales. La actividad fue orientada a estudiantes de la facultad de Ingeniería FACI y otras facultades. La capacitación estuvo a cargo de Daniel Enrique Delgado Pérez, profesional con más de 8 años de experiencia en gestión de la innovación, Master en transformación digital y desarrollo de negocios. La actividad incluyó herramientas prácticas para la innovación inicial, la gestión de la innovación y el desarrollo de negocios con énfasis en digitalización.",
+  "objetivo_general": "Desarrollar el curso técnico de Innovación & Desarrollo de negocios digitales que permita a los estudiantes de diversas facultades de Unitecnar abordar el mundo de la innovación y los negocios digitales, generando una visión global con énfasis en la digitalización de procesos y negocios modernos.",
+  "objetivos_especificos": [
+    "Realizar introducción general de innovación y negocios modernos.",
+    "Realizar introducción de los objetivos globales de sostenibilidad.",
+    "Explicar a profundidad las diferentes herramientas para la innovación inicial, gestión de la misma y el desarrollo de negocio con énfasis en digitalización.",
+    "Desarrollar un ejercicio práctico con equipos colaborativos, planteando ideas y transformándolas en negocio al estilo 'Cuarto de escape'."
+  ],
+  "resultados_aprendizaje_estudiantes": [
+    "El estudiante será capaz de generar innovación orientada a resultados de corto plazo y su gestión general.",
+    "Será capaz de generar MVP altamente eficientes y desarrollar negocios mediante la herramienta BMC.",
+    "Conoce los modelos digitales de monetización para generar ingresos a partir de la digitalización."
+  ],
+  "resultados_aprendizaje_docentes": "",
+  "metodologia_evaluacion_ra": "Verificación de asistencia; debate de conceptos; ejercicio de aplicación.",
+  "rubricas_evaluacion": "Asistencia 50%, actividad 50%.",
+  "evidencias": "",
+  "archivo_fuente": "Charla Innovacion.pdf",
+  "fecha_procesamiento": "2025-12-07"
+}
